@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T05:13:08+00:00",
+  "generated_at": "2026-12-01T09:47:53+00:00",
   "diocese": "청주교구",
   "diocese_id": "201000023",
   "count": 81,
@@ -2603,7 +2603,7 @@
         },
         "saturday": [
           {
-            "time": "20:00",
+            "time": "19:30",
             "note": null
           }
         ],
@@ -2618,7 +2618,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:19:30 thu:10:00 fri:19:30 saturday:20:00 sunday:07:30(능산/1주, 대축일은 본당), 10:00"
+        "raw": "mon:06:00 tue:19:30 wed:19:30 thu:10:00 fri:19:30 saturday:19:30 sunday:07:30(능산/1주, 대축일은 본당), 10:00"
       },
       "church_id": "201000997",
       "match_method": "phone"
