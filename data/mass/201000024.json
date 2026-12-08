@@ -1,78 +1,14 @@
 {
-  "generated_at": "2026-12-01T09:47:53+00:00",
+  "generated_at": "2026-12-08T07:02:34+00:00",
   "diocese": "마산교구",
   "diocese_id": "201000024",
   "count": 68,
   "masses": [
     {
-      "parish_name": "대건",
+      "parish_name": "경화동",
       "diocese": "마산교구",
       "phone": null,
-      "source_url": "http://dg.cathms.kr/",
-      "mass": {
-        "weekday": {
-          "mon": [],
-          "tue": [],
-          "wed": [],
-          "thu": [],
-          "fri": []
-        },
-        "saturday": [],
-        "sunday": [
-          {
-            "time": "04:00",
-            "note": null
-          },
-          {
-            "time": "10:00",
-            "note": "천주의 성모마리아 대... 미사 시간 :"
-          },
-          {
-            "time": "09:00",
-            "note": "."
-          },
-          {
-            "time": "01:00",
-            "note": null
-          },
-          {
-            "time": "21:00",
-            "note": "설 명절 합동미사"
-          },
-          {
-            "time": "11:00",
-            "note": "설명절 함동위령미사",
-            "kind": [
-              "위령"
-            ],
-            "type": [
-              "위령"
-            ]
-          },
-          {
-            "time": "11:00",
-            "note": "2023"
-          },
-          {
-            "time": "01:00",
-            "note": null
-          },
-          {
-            "time": "21:00",
-            "note": "대림 제1"
-          }
-        ],
-        "special": [],
-        "raw": "sunday (자비축일... 2020-04-10 천주의 성모마리아 대... 미사 시간 :  09:00 .  11:00 . 저녁미사 없습니다 2023-01-21 설 명절 합동미사 11:00 설명절 함동위령미사  11:00 2023-01-21 대림 제1"
-      },
-      "church_id": "201001048",
-      "match_method": "name"
-    },
-    {
-      "parish_name": "장승포",
-      "diocese": "마산교구",
-      "phone": null,
-      "source_url": "http://jsp.cathms.kr/xe/prayer01",
+      "source_url": "http://kyung.cathms.kr/",
       "mass": {
         "weekday": {
           "mon": [],
@@ -109,25 +45,467 @@
         ],
         "sunday": [
           {
-            "time": "10:30",
+            "time": "07:00",
             "note": null
           },
           {
-            "time": "17:00",
+            "time": "10:30",
             "note": null
           }
         ],
         "special": [],
-        "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 18:00; sunday 10:30 17:00"
+        "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 18:00; sunday 07:00 10:30"
       },
-      "church_id": "201001086",
+      "church_id": "201001040",
       "match_method": "name"
     },
     {
-      "parish_name": "중동",
+      "parish_name": "거창",
       "diocese": "마산교구",
       "phone": null,
-      "source_url": "http://jd.cathms.kr/xe/board_LuAU21/8859",
+      "source_url": "http://geo.cathms.kr/xe/page_foxn59",
+      "mass": {
+        "weekday": {
+          "mon": [],
+          "tue": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "wed": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ],
+          "thu": [
+            {
+              "time": "19:30",
+              "note": "﻿"
+            }
+          ],
+          "fri": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ]
+        },
+        "saturday": [
+          {
+            "time": "18:30",
+            "note": null
+          }
+        ],
+        "sunday": [
+          {
+            "time": "09:00",
+            "note": null
+          },
+          {
+            "time": "10:30",
+            "note": null
+          }
+        ],
+        "special": [],
+        "raw": "tue 19:30; wed 10:00; thu ﻿19:30 ﻿; fri 10:00; saturday 18:30; sunday 09:00 10:30"
+      },
+      "church_id": "201001039",
+      "match_method": "name"
+    },
+    {
+      "parish_name": "고현",
+      "diocese": "마산교구",
+      "phone": null,
+      "source_url": "http://goh.cathms.kr/xe/page_Awcw22",
+      "mass": {
+        "weekday": {
+          "mon": [
+            {
+              "time": "09:00",
+              "note": null
+            }
+          ],
+          "tue": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "wed": [
+            {
+              "time": "10:00",
+              "note": null
+            },
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "thu": [
+            {
+              "time": "10:00",
+              "note": null
+            },
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "fri": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ]
+        },
+        "saturday": [
+          {
+            "time": "15:00",
+            "note": "특전",
+            "kind": [
+              "특전"
+            ],
+            "type": [
+              "특전"
+            ]
+          },
+          {
+            "time": "18:30",
+            "note": null
+          }
+        ],
+        "sunday": [
+          {
+            "time": "06:30",
+            "note": null
+          },
+          {
+            "time": "08:30",
+            "note": null
+          },
+          {
+            "time": "10:30",
+            "note": null
+          },
+          {
+            "time": "19:30",
+            "note": null
+          }
+        ],
+        "special": [],
+        "raw": "mon 09:00; tue 19:30; wed 10:00 19:30; thu 10:00 19:30; fri 10:00; saturday 어린이 15:00 특전 18:30; sunday 06:30 08:30 10:30 19:30"
+      },
+      "church_id": "201001042",
+      "match_method": "name"
+    },
+    {
+      "parish_name": "명서동",
+      "diocese": "마산교구",
+      "phone": null,
+      "source_url": "http://ms.cathms.kr/xe/churh9",
+      "mass": {
+        "weekday": {
+          "mon": [
+            {
+              "time": "06:30",
+              "note": null
+            }
+          ],
+          "tue": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "wed": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ],
+          "thu": [
+            {
+              "time": "10:00",
+              "note": null
+            },
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "fri": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ]
+        },
+        "saturday": [
+          {
+            "time": "10:00",
+            "note": null
+          },
+          {
+            "time": "16:00",
+            "note": "초등부",
+            "audience": [
+              "초등부"
+            ],
+            "type": [
+              "초등부"
+            ]
+          },
+          {
+            "time": "18:30",
+            "note": "중고등부",
+            "audience": [
+              "중고등부"
+            ],
+            "type": [
+              "중고등부"
+            ]
+          }
+        ],
+        "sunday": [
+          {
+            "time": "09:00",
+            "note": null
+          },
+          {
+            "time": "10:30",
+            "note": "교중미사",
+            "kind": [
+              "교중"
+            ],
+            "type": [
+              "교중"
+            ]
+          },
+          {
+            "time": "19:30",
+            "note": "청년부",
+            "audience": [
+              "청년"
+            ],
+            "type": [
+              "청년"
+            ]
+          }
+        ],
+        "special": [],
+        "raw": "mon 06:30; tue 19:30; wed 10:00; thu 10:00 19:30; fri 10:00; saturday 10:00 16:00 (초등부) 18:30 (중고등부); sunday 09:00 10:30 (교중미사) 19:30 (청년부)"
+      },
+      "church_id": "201001053",
+      "match_method": "name"
+    },
+    {
+      "parish_name": "호계",
+      "diocese": "마산교구",
+      "phone": null,
+      "source_url": "http://hg.cathms.kr/",
+      "mass": {
+        "weekday": {
+          "mon": [],
+          "tue": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "wed": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ],
+          "thu": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "fri": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ]
+        },
+        "saturday": [
+          {
+            "time": "18:00",
+            "note": null
+          }
+        ],
+        "sunday": [
+          {
+            "time": "07:00",
+            "note": null
+          },
+          {
+            "time": "10:30",
+            "note": null
+          },
+          {
+            "time": "19:30",
+            "note": null
+          }
+        ],
+        "special": [],
+        "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 18:00; sunday 7:00 10:30 19:30"
+      },
+      "church_id": "201001108",
+      "match_method": "name"
+    },
+    {
+      "parish_name": "구암동",
+      "diocese": "마산교구",
+      "phone": null,
+      "source_url": "http://ga.cathms.kr/",
+      "mass": {
+        "weekday": {
+          "mon": [],
+          "tue": [
+            {
+              "time": "07:30",
+              "note": null
+            }
+          ],
+          "wed": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ],
+          "thu": [
+            {
+              "time": "07:30",
+              "note": null
+            }
+          ],
+          "fri": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ]
+        },
+        "saturday": [
+          {
+            "time": "06:00",
+            "note": null
+          }
+        ],
+        "sunday": [
+          {
+            "time": "07:00",
+            "note": null
+          },
+          {
+            "time": "10:30",
+            "note": null
+          }
+        ],
+        "special": [],
+        "raw": "tue 7:30; wed 10:00; thu 7:30; fri 10:00; saturday 6:00; sunday 7:00 10:30"
+      },
+      "church_id": "201001043",
+      "match_method": "name"
+    },
+    {
+      "parish_name": "남해",
+      "diocese": "마산교구",
+      "phone": null,
+      "source_url": "http://nh.cathms.kr/",
+      "mass": {
+        "weekday": {
+          "mon": [
+            {
+              "time": "06:30",
+              "note": null
+            }
+          ],
+          "tue": [
+            {
+              "time": "19:00",
+              "note": null
+            }
+          ],
+          "wed": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ],
+          "thu": [
+            {
+              "time": "19:00",
+              "note": null
+            }
+          ],
+          "fri": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ]
+        },
+        "saturday": [
+          {
+            "time": "17:00",
+            "note": null
+          },
+          {
+            "time": "19:00",
+            "note": "학생",
+            "audience": [
+              "학생"
+            ],
+            "type": [
+              "학생"
+            ]
+          }
+        ],
+        "sunday": [
+          {
+            "time": "10:30",
+            "note": "교중) 공소주일미사 (둘째, 셋째, 넷째 주) 은점",
+            "kind": [
+              "교중"
+            ],
+            "type": [
+              "교중"
+            ],
+            "place": true,
+            "recurrence": {
+              "weeks": [
+                4
+              ],
+              "raw": "(교중) 공소주일미사 (둘째, 셋째, 넷째 주) 은점"
+            }
+          },
+          {
+            "time": "14:30",
+            "note": "미조"
+          },
+          {
+            "time": "16:00",
+            "note": null
+          }
+        ],
+        "special": [],
+        "raw": "mon 06:30; tue 19:00; wed 10:00; thu 19:00; fri 10:00; saturday 17:00 19:00(학생); sunday 10:30(교중) 공소주일미사 (둘째, 셋째, 넷째 주) 은점 14:30 미조 16:00"
+      },
+      "church_id": "201001047",
+      "match_method": "name"
+    },
+    {
+      "parish_name": "대방동",
+      "diocese": "마산교구",
+      "phone": null,
+      "source_url": "http://db.cathms.kr/",
       "mass": {
         "weekday": {
           "mon": [
@@ -216,74 +594,14 @@
         "special": [],
         "raw": "mon 06:30; tue 19:30; wed 10:00 19:30; thu 10:00 19:30; fri 10:00 19:30; saturday 10:00 어린이 16:00 중고등 19:30; sunday 06:30 10:30 19:30"
       },
-      "church_id": "201001089",
+      "church_id": "201001049",
       "match_method": "name"
     },
     {
-      "parish_name": "진영",
+      "parish_name": "봉곡동",
       "diocese": "마산교구",
       "phone": null,
-      "source_url": "http://jy.cathms.kr/xe/board_Yuex31/7649",
-      "mass": {
-        "weekday": {
-          "mon": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ],
-          "tue": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "wed": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ],
-          "thu": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "fri": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ]
-        },
-        "saturday": [
-          {
-            "time": "18:00",
-            "note": null
-          }
-        ],
-        "sunday": [
-          {
-            "time": "06:30",
-            "note": null
-          },
-          {
-            "time": "10:30",
-            "note": null
-          }
-        ],
-        "special": [],
-        "raw": "mon 10:00; tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 특 전 18:00; sunday 06:30 10:30"
-      },
-      "church_id": "201001095",
-      "match_method": "name"
-    },
-    {
-      "parish_name": "함양",
-      "diocese": "마산교구",
-      "phone": null,
-      "source_url": "http://ham.cathms.kr/xe/board_Yuex31/5378",
+      "source_url": "http://bong.cathms.kr/",
       "mass": {
         "weekday": {
           "mon": [],
@@ -315,15 +633,7 @@
         "saturday": [
           {
             "time": "18:30",
-            "note": "초중고등부",
-            "audience": [
-              "초중고",
-              "중고등부"
-            ],
-            "type": [
-              "초중고",
-              "중고등부"
-            ]
+            "note": null
           }
         ],
         "sunday": [
@@ -333,189 +643,13 @@
           },
           {
             "time": "10:30",
-            "note": "교중미사",
-            "kind": [
-              "교중"
-            ],
-            "type": [
-              "교중"
-            ]
-          },
-          {
-            "time": "17:00",
-            "note": "공소미사) 2주: 운산 3주: 문정",
-            "place": true
-          }
-        ],
-        "special": [],
-        "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 18:30 (초중고등부); sunday 06:30 10:30 (교중미사) 17:00 (공소미사) 2주: 운산 3주: 문정"
-      },
-      "church_id": "201001106",
-      "match_method": "name"
-    },
-    {
-      "parish_name": "호계",
-      "diocese": "마산교구",
-      "phone": null,
-      "source_url": "http://hg.cathms.kr/",
-      "mass": {
-        "weekday": {
-          "mon": [],
-          "tue": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "wed": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ],
-          "thu": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "fri": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ]
-        },
-        "saturday": [
-          {
-            "time": "18:00",
-            "note": null
-          }
-        ],
-        "sunday": [
-          {
-            "time": "07:00",
-            "note": null
-          },
-          {
-            "time": "10:30",
-            "note": null
-          },
-          {
-            "time": "19:30",
             "note": null
           }
         ],
         "special": [],
-        "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 18:00; sunday 7:00 10:30 19:30"
+        "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 18:30; sunday 06:30 10:30"
       },
-      "church_id": "201001108",
-      "match_method": "name"
-    },
-    {
-      "parish_name": "여좌동",
-      "diocese": "마산교구",
-      "phone": null,
-      "source_url": "http://yeo.cathms.kr/",
-      "mass": {
-        "weekday": {
-          "mon": [],
-          "tue": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "wed": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ],
-          "thu": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "fri": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ]
-        },
-        "saturday": [
-          {
-            "time": "18:00",
-            "note": null
-          }
-        ],
-        "sunday": [
-          {
-            "time": "07:00",
-            "note": null
-          },
-          {
-            "time": "10:30",
-            "note": null
-          }
-        ],
-        "special": [],
-        "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 초.중.고 주일저녁미사 18:00; sunday 7:00 10:30"
-      },
-      "church_id": "201001076",
-      "match_method": "name"
-    },
-    {
-      "parish_name": "영산",
-      "diocese": "마산교구",
-      "phone": null,
-      "source_url": "http://ys.cathms.kr/",
-      "mass": {
-        "weekday": {
-          "mon": [],
-          "tue": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "wed": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ],
-          "thu": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "fri": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ]
-        },
-        "saturday": [
-          {
-            "time": "19:30",
-            "note": null
-          }
-        ],
-        "sunday": [
-          {
-            "time": "10:30",
-            "note": null
-          }
-        ],
-        "special": [],
-        "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 19:30; sunday 10:30"
-      },
-      "church_id": "201008160",
+      "church_id": "201001056",
       "match_method": "name"
     },
     {
@@ -574,10 +708,10 @@
       "match_method": "name"
     },
     {
-      "parish_name": "하청",
+      "parish_name": "창녕",
       "diocese": "마산교구",
       "phone": null,
-      "source_url": "http://hac.cathms.kr/",
+      "source_url": "http://cn.cathms.kr/",
       "mass": {
         "weekday": {
           "mon": [],
@@ -589,7 +723,7 @@
           ],
           "wed": [
             {
-              "time": "10:00",
+              "time": "10:30",
               "note": null
             }
           ],
@@ -601,7 +735,7 @@
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
               "note": null
             }
           ]
@@ -619,9 +753,9 @@
           }
         ],
         "special": [],
-        "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 19:30; sunday 10:30"
+        "raw": "tue 19:30; wed 10:30; thu 19:30; fri 10:30; saturday 19:30; sunday 10:30"
       },
-      "church_id": "201006911",
+      "church_id": "201001096",
       "match_method": "name"
     },
     {
@@ -1958,6 +2092,512 @@
       ]
     },
     {
+      "parish_name": "대건",
+      "diocese": "마산교구",
+      "phone": null,
+      "source_url": "http://dg.cathms.kr/",
+      "mass": {
+        "weekday": {
+          "mon": [],
+          "tue": [],
+          "wed": [],
+          "thu": [],
+          "fri": []
+        },
+        "saturday": [],
+        "sunday": [
+          {
+            "time": "04:00",
+            "note": null
+          },
+          {
+            "time": "10:00",
+            "note": "천주의 성모마리아 대... 미사 시간 :"
+          },
+          {
+            "time": "09:00",
+            "note": "."
+          },
+          {
+            "time": "01:00",
+            "note": null
+          },
+          {
+            "time": "21:00",
+            "note": "설 명절 합동미사"
+          },
+          {
+            "time": "11:00",
+            "note": "설명절 함동위령미사",
+            "kind": [
+              "위령"
+            ],
+            "type": [
+              "위령"
+            ]
+          },
+          {
+            "time": "11:00",
+            "note": "2023"
+          },
+          {
+            "time": "01:00",
+            "note": null
+          },
+          {
+            "time": "21:00",
+            "note": "대림 제1"
+          }
+        ],
+        "special": [],
+        "raw": "sunday (자비축일... 2020-04-10 천주의 성모마리아 대... 미사 시간 :  09:00 .  11:00 . 저녁미사 없습니다 2023-01-21 설 명절 합동미사 11:00 설명절 함동위령미사  11:00 2023-01-21 대림 제1"
+      },
+      "church_id": "201001048",
+      "match_method": "name"
+    },
+    {
+      "parish_name": "장승포",
+      "diocese": "마산교구",
+      "phone": null,
+      "source_url": "http://jsp.cathms.kr/xe/prayer01",
+      "mass": {
+        "weekday": {
+          "mon": [],
+          "tue": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "wed": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ],
+          "thu": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "fri": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ]
+        },
+        "saturday": [
+          {
+            "time": "18:00",
+            "note": null
+          }
+        ],
+        "sunday": [
+          {
+            "time": "10:30",
+            "note": null
+          },
+          {
+            "time": "17:00",
+            "note": null
+          }
+        ],
+        "special": [],
+        "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 18:00; sunday 10:30 17:00"
+      },
+      "church_id": "201001086",
+      "match_method": "name"
+    },
+    {
+      "parish_name": "중동",
+      "diocese": "마산교구",
+      "phone": null,
+      "source_url": "http://jd.cathms.kr/xe/board_LuAU21/8859",
+      "mass": {
+        "weekday": {
+          "mon": [
+            {
+              "time": "06:30",
+              "note": null
+            }
+          ],
+          "tue": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "wed": [
+            {
+              "time": "10:00",
+              "note": null
+            },
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "thu": [
+            {
+              "time": "10:00",
+              "note": null
+            },
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "fri": [
+            {
+              "time": "10:00",
+              "note": null
+            },
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ]
+        },
+        "saturday": [
+          {
+            "time": "10:00",
+            "note": "어린이",
+            "audience": [
+              "어린이"
+            ],
+            "type": [
+              "어린이"
+            ]
+          },
+          {
+            "time": "16:00",
+            "note": "중고등",
+            "audience": [
+              "중고등"
+            ],
+            "type": [
+              "중고등"
+            ]
+          },
+          {
+            "time": "19:30",
+            "note": null
+          }
+        ],
+        "sunday": [
+          {
+            "time": "06:30",
+            "note": null
+          },
+          {
+            "time": "10:30",
+            "note": null
+          },
+          {
+            "time": "19:30",
+            "note": null
+          }
+        ],
+        "special": [],
+        "raw": "mon 06:30; tue 19:30; wed 10:00 19:30; thu 10:00 19:30; fri 10:00 19:30; saturday 10:00 어린이 16:00 중고등 19:30; sunday 06:30 10:30 19:30"
+      },
+      "church_id": "201001089",
+      "match_method": "name"
+    },
+    {
+      "parish_name": "진영",
+      "diocese": "마산교구",
+      "phone": null,
+      "source_url": "http://jy.cathms.kr/xe/board_Yuex31/7649",
+      "mass": {
+        "weekday": {
+          "mon": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ],
+          "tue": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "wed": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ],
+          "thu": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "fri": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ]
+        },
+        "saturday": [
+          {
+            "time": "18:00",
+            "note": null
+          }
+        ],
+        "sunday": [
+          {
+            "time": "06:30",
+            "note": null
+          },
+          {
+            "time": "10:30",
+            "note": null
+          }
+        ],
+        "special": [],
+        "raw": "mon 10:00; tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 특 전 18:00; sunday 06:30 10:30"
+      },
+      "church_id": "201001095",
+      "match_method": "name"
+    },
+    {
+      "parish_name": "함양",
+      "diocese": "마산교구",
+      "phone": null,
+      "source_url": "http://ham.cathms.kr/xe/board_Yuex31/5378",
+      "mass": {
+        "weekday": {
+          "mon": [],
+          "tue": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "wed": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ],
+          "thu": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "fri": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ]
+        },
+        "saturday": [
+          {
+            "time": "18:30",
+            "note": "초중고등부",
+            "audience": [
+              "초중고",
+              "중고등부"
+            ],
+            "type": [
+              "초중고",
+              "중고등부"
+            ]
+          }
+        ],
+        "sunday": [
+          {
+            "time": "06:30",
+            "note": null
+          },
+          {
+            "time": "10:30",
+            "note": "교중미사",
+            "kind": [
+              "교중"
+            ],
+            "type": [
+              "교중"
+            ]
+          },
+          {
+            "time": "17:00",
+            "note": "공소미사) 2주: 운산 3주: 문정",
+            "place": true
+          }
+        ],
+        "special": [],
+        "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 18:30 (초중고등부); sunday 06:30 10:30 (교중미사) 17:00 (공소미사) 2주: 운산 3주: 문정"
+      },
+      "church_id": "201001106",
+      "match_method": "name"
+    },
+    {
+      "parish_name": "여좌동",
+      "diocese": "마산교구",
+      "phone": null,
+      "source_url": "http://yeo.cathms.kr/",
+      "mass": {
+        "weekday": {
+          "mon": [],
+          "tue": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "wed": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ],
+          "thu": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "fri": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ]
+        },
+        "saturday": [
+          {
+            "time": "18:00",
+            "note": null
+          }
+        ],
+        "sunday": [
+          {
+            "time": "07:00",
+            "note": null
+          },
+          {
+            "time": "10:30",
+            "note": null
+          }
+        ],
+        "special": [],
+        "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 초.중.고 주일저녁미사 18:00; sunday 7:00 10:30"
+      },
+      "church_id": "201001076",
+      "match_method": "name"
+    },
+    {
+      "parish_name": "영산",
+      "diocese": "마산교구",
+      "phone": null,
+      "source_url": "http://ys.cathms.kr/",
+      "mass": {
+        "weekday": {
+          "mon": [],
+          "tue": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "wed": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ],
+          "thu": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "fri": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ]
+        },
+        "saturday": [
+          {
+            "time": "19:30",
+            "note": null
+          }
+        ],
+        "sunday": [
+          {
+            "time": "10:30",
+            "note": null
+          }
+        ],
+        "special": [],
+        "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 19:30; sunday 10:30"
+      },
+      "church_id": "201008160",
+      "match_method": "name"
+    },
+    {
+      "parish_name": "하청",
+      "diocese": "마산교구",
+      "phone": null,
+      "source_url": "http://hac.cathms.kr/",
+      "mass": {
+        "weekday": {
+          "mon": [],
+          "tue": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "wed": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ],
+          "thu": [
+            {
+              "time": "19:30",
+              "note": null
+            }
+          ],
+          "fri": [
+            {
+              "time": "10:00",
+              "note": null
+            }
+          ]
+        },
+        "saturday": [
+          {
+            "time": "19:30",
+            "note": null
+          }
+        ],
+        "sunday": [
+          {
+            "time": "10:30",
+            "note": null
+          }
+        ],
+        "special": [],
+        "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 19:30; sunday 10:30"
+      },
+      "church_id": "201006911",
+      "match_method": "name"
+    },
+    {
       "parish_name": "가좌동",
       "diocese": "마산교구",
       "phone": null,
@@ -2066,106 +2706,6 @@
         "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 18:00; sunday 06:30 10:30"
       },
       "church_id": "201001045",
-      "match_method": "name"
-    },
-    {
-      "parish_name": "명서동",
-      "diocese": "마산교구",
-      "phone": null,
-      "source_url": "http://ms.cathms.kr/xe/churh9",
-      "mass": {
-        "weekday": {
-          "mon": [
-            {
-              "time": "06:30",
-              "note": null
-            }
-          ],
-          "tue": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "wed": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ],
-          "thu": [
-            {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "fri": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ]
-        },
-        "saturday": [
-          {
-            "time": "10:00",
-            "note": null
-          },
-          {
-            "time": "16:00",
-            "note": "초등부",
-            "audience": [
-              "초등부"
-            ],
-            "type": [
-              "초등부"
-            ]
-          },
-          {
-            "time": "18:30",
-            "note": "중고등부",
-            "audience": [
-              "중고등부"
-            ],
-            "type": [
-              "중고등부"
-            ]
-          }
-        ],
-        "sunday": [
-          {
-            "time": "09:00",
-            "note": null
-          },
-          {
-            "time": "10:30",
-            "note": "교중미사",
-            "kind": [
-              "교중"
-            ],
-            "type": [
-              "교중"
-            ]
-          },
-          {
-            "time": "19:30",
-            "note": "청년부",
-            "audience": [
-              "청년"
-            ],
-            "type": [
-              "청년"
-            ]
-          }
-        ],
-        "special": [],
-        "raw": "mon 06:30; tue 19:30; wed 10:00; thu 10:00 19:30; fri 10:00; saturday 10:00 16:00 (초등부) 18:30 (중고등부); sunday 09:00 10:30 (교중미사) 19:30 (청년부)"
-      },
-      "church_id": "201001053",
       "match_method": "name"
     },
     {
@@ -2834,244 +3374,6 @@
       "match_method": "name"
     },
     {
-      "parish_name": "구암동",
-      "diocese": "마산교구",
-      "phone": null,
-      "source_url": "http://ga.cathms.kr/",
-      "mass": {
-        "weekday": {
-          "mon": [],
-          "tue": [
-            {
-              "time": "07:30",
-              "note": null
-            }
-          ],
-          "wed": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ],
-          "thu": [
-            {
-              "time": "07:30",
-              "note": null
-            }
-          ],
-          "fri": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ]
-        },
-        "saturday": [
-          {
-            "time": "06:00",
-            "note": null
-          }
-        ],
-        "sunday": [
-          {
-            "time": "07:00",
-            "note": null
-          },
-          {
-            "time": "10:30",
-            "note": null
-          }
-        ],
-        "special": [],
-        "raw": "tue 7:30; wed 10:00; thu 7:30; fri 10:00; saturday 6:00; sunday 7:00 10:30"
-      },
-      "church_id": "201001043",
-      "match_method": "name"
-    },
-    {
-      "parish_name": "남해",
-      "diocese": "마산교구",
-      "phone": null,
-      "source_url": "http://nh.cathms.kr/",
-      "mass": {
-        "weekday": {
-          "mon": [
-            {
-              "time": "06:30",
-              "note": null
-            }
-          ],
-          "tue": [
-            {
-              "time": "19:00",
-              "note": null
-            }
-          ],
-          "wed": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ],
-          "thu": [
-            {
-              "time": "19:00",
-              "note": null
-            }
-          ],
-          "fri": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ]
-        },
-        "saturday": [
-          {
-            "time": "17:00",
-            "note": null
-          },
-          {
-            "time": "19:00",
-            "note": "학생",
-            "audience": [
-              "학생"
-            ],
-            "type": [
-              "학생"
-            ]
-          }
-        ],
-        "sunday": [
-          {
-            "time": "10:30",
-            "note": "교중) 공소주일미사 (둘째, 셋째, 넷째 주) 은점",
-            "kind": [
-              "교중"
-            ],
-            "type": [
-              "교중"
-            ],
-            "place": true,
-            "recurrence": {
-              "weeks": [
-                4
-              ],
-              "raw": "(교중) 공소주일미사 (둘째, 셋째, 넷째 주) 은점"
-            }
-          },
-          {
-            "time": "14:30",
-            "note": "미조"
-          },
-          {
-            "time": "16:00",
-            "note": null
-          }
-        ],
-        "special": [],
-        "raw": "mon 06:30; tue 19:00; wed 10:00; thu 19:00; fri 10:00; saturday 17:00 19:00(학생); sunday 10:30(교중) 공소주일미사 (둘째, 셋째, 넷째 주) 은점 14:30 미조 16:00"
-      },
-      "church_id": "201001047",
-      "match_method": "name"
-    },
-    {
-      "parish_name": "대방동",
-      "diocese": "마산교구",
-      "phone": null,
-      "source_url": "http://db.cathms.kr/",
-      "mass": {
-        "weekday": {
-          "mon": [
-            {
-              "time": "06:30",
-              "note": null
-            }
-          ],
-          "tue": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "wed": [
-            {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "thu": [
-            {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "fri": [
-            {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ]
-        },
-        "saturday": [
-          {
-            "time": "10:00",
-            "note": "어린이",
-            "audience": [
-              "어린이"
-            ],
-            "type": [
-              "어린이"
-            ]
-          },
-          {
-            "time": "16:00",
-            "note": "중고등",
-            "audience": [
-              "중고등"
-            ],
-            "type": [
-              "중고등"
-            ]
-          },
-          {
-            "time": "19:30",
-            "note": null
-          }
-        ],
-        "sunday": [
-          {
-            "time": "06:30",
-            "note": null
-          },
-          {
-            "time": "10:30",
-            "note": null
-          },
-          {
-            "time": "19:30",
-            "note": null
-          }
-        ],
-        "special": [],
-        "raw": "mon 06:30; tue 19:30; wed 10:00 19:30; thu 10:00 19:30; fri 10:00 19:30; saturday 10:00 어린이 16:00 중고등 19:30; sunday 06:30 10:30 19:30"
-      },
-      "church_id": "201001049",
-      "match_method": "name"
-    },
-    {
       "parish_name": "옥포",
       "diocese": "마산교구",
       "phone": null,
@@ -3149,57 +3451,6 @@
         "raw": "mon 06:30; tue 19:30; wed 10:00 19:30; thu 10:00 19:30; fri 10:00 19:30; saturday 16:00 18:00; sunday 06:30 10:30 19:30"
       },
       "church_id": "201001079",
-      "match_method": "name"
-    },
-    {
-      "parish_name": "창녕",
-      "diocese": "마산교구",
-      "phone": null,
-      "source_url": "http://cn.cathms.kr/",
-      "mass": {
-        "weekday": {
-          "mon": [],
-          "tue": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "wed": [
-            {
-              "time": "10:30",
-              "note": null
-            }
-          ],
-          "thu": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "fri": [
-            {
-              "time": "10:30",
-              "note": null
-            }
-          ]
-        },
-        "saturday": [
-          {
-            "time": "19:30",
-            "note": null
-          }
-        ],
-        "sunday": [
-          {
-            "time": "10:30",
-            "note": null
-          }
-        ],
-        "special": [],
-        "raw": "tue 19:30; wed 10:30; thu 19:30; fri 10:30; saturday 19:30; sunday 10:30"
-      },
-      "church_id": "201001096",
       "match_method": "name"
     },
     {
@@ -3311,147 +3562,6 @@
         "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 19:00; sunday 10:30"
       },
       "church_id": "201001104",
-      "match_method": "name"
-    },
-    {
-      "parish_name": "거창",
-      "diocese": "마산교구",
-      "phone": null,
-      "source_url": "http://geo.cathms.kr/xe/page_foxn59",
-      "mass": {
-        "weekday": {
-          "mon": [],
-          "tue": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "wed": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ],
-          "thu": [
-            {
-              "time": "19:30",
-              "note": "﻿"
-            }
-          ],
-          "fri": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ]
-        },
-        "saturday": [
-          {
-            "time": "18:30",
-            "note": null
-          }
-        ],
-        "sunday": [
-          {
-            "time": "09:00",
-            "note": null
-          },
-          {
-            "time": "10:30",
-            "note": null
-          }
-        ],
-        "special": [],
-        "raw": "tue 19:30; wed 10:00; thu ﻿19:30 ﻿; fri 10:00; saturday 18:30; sunday 09:00 10:30"
-      },
-      "church_id": "201001039",
-      "match_method": "name"
-    },
-    {
-      "parish_name": "고현",
-      "diocese": "마산교구",
-      "phone": null,
-      "source_url": "http://goh.cathms.kr/xe/page_Awcw22",
-      "mass": {
-        "weekday": {
-          "mon": [
-            {
-              "time": "09:00",
-              "note": null
-            }
-          ],
-          "tue": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "wed": [
-            {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "thu": [
-            {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "fri": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ]
-        },
-        "saturday": [
-          {
-            "time": "15:00",
-            "note": "특전",
-            "kind": [
-              "특전"
-            ],
-            "type": [
-              "특전"
-            ]
-          },
-          {
-            "time": "18:30",
-            "note": null
-          }
-        ],
-        "sunday": [
-          {
-            "time": "06:30",
-            "note": null
-          },
-          {
-            "time": "08:30",
-            "note": null
-          },
-          {
-            "time": "10:30",
-            "note": null
-          },
-          {
-            "time": "19:30",
-            "note": null
-          }
-        ],
-        "special": [],
-        "raw": "mon 09:00; tue 19:30; wed 10:00 19:30; thu 10:00 19:30; fri 10:00; saturday 어린이 15:00 특전 18:30; sunday 06:30 08:30 10:30 19:30"
-      },
-      "church_id": "201001042",
       "match_method": "name"
     },
     {
@@ -4079,116 +4189,6 @@
         "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 18:00; sunday 10:30"
       },
       "church_id": "201001074",
-      "match_method": "name"
-    },
-    {
-      "parish_name": "봉곡동",
-      "diocese": "마산교구",
-      "phone": null,
-      "source_url": "http://bong.cathms.kr/",
-      "mass": {
-        "weekday": {
-          "mon": [],
-          "tue": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "wed": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ],
-          "thu": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "fri": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ]
-        },
-        "saturday": [
-          {
-            "time": "18:30",
-            "note": null
-          }
-        ],
-        "sunday": [
-          {
-            "time": "06:30",
-            "note": null
-          },
-          {
-            "time": "10:30",
-            "note": null
-          }
-        ],
-        "special": [],
-        "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 18:30; sunday 06:30 10:30"
-      },
-      "church_id": "201001056",
-      "match_method": "name"
-    },
-    {
-      "parish_name": "경화동",
-      "diocese": "마산교구",
-      "phone": null,
-      "source_url": "http://kyung.cathms.kr/",
-      "mass": {
-        "weekday": {
-          "mon": [],
-          "tue": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "wed": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ],
-          "thu": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "fri": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ]
-        },
-        "saturday": [
-          {
-            "time": "18:00",
-            "note": null
-          }
-        ],
-        "sunday": [
-          {
-            "time": "07:00",
-            "note": null
-          },
-          {
-            "time": "10:30",
-            "note": null
-          }
-        ],
-        "special": [],
-        "raw": "tue 19:30; wed 10:00; thu 19:30; fri 10:00; saturday 18:00; sunday 07:00 10:30"
-      },
-      "church_id": "201001040",
       "match_method": "name"
     },
     {
