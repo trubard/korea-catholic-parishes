@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:20:51+00:00",
+  "generated_at": "2026-12-22T02:37:46+00:00",
   "diocese": "수원교구",
   "diocese_id": "201000018",
   "count": 222,
@@ -29,37 +29,13 @@
               "note": null
             }
           ],
-          "thu": [
-            {
-              "time": "19:00",
-              "note": null
-            }
-          ],
-          "fri": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ]
+          "thu": [],
+          "fri": []
         },
-        "saturday": [
-          {
-            "time": "17:00",
-            "note": null
-          }
-        ],
-        "sunday": [
-          {
-            "time": "10:30",
-            "note": null
-          },
-          {
-            "time": "19:00",
-            "note": null
-          }
-        ],
+        "saturday": [],
+        "sunday": [],
         "special": [],
-        "raw": "mon:06:30 tue:19:00 wed:10:00 thu:19:00 fri:10:00 saturday:17:00 sunday:10:30, 19:00"
+        "raw": "mon:06:30 tue:19:00 wed:10:00"
       },
       "church_id": "201000441",
       "match_method": "phone"
@@ -91,13 +67,17 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
               "time": "10:00",
+              "note": null
+            },
+            {
+              "time": "19:00",
               "note": null
             }
           ]
@@ -123,7 +103,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:00 sunday:07:00, 10:00, 19:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:20:00 fri:10:00, 19:00 saturday:19:00 sunday:07:00, 10:00, 19:00"
       },
       "church_id": "201000442",
       "match_method": "phone"
@@ -219,13 +199,17 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "15:00",
               "note": null
             }
           ]
@@ -251,7 +235,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:15:00, 19:00 sunday:08:30, 11:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:20:00 fri:11:00, 15:00 saturday:15:00, 19:00 sunday:08:30, 11:00"
       },
       "church_id": "201008468",
       "match_method": "phone"
@@ -289,7 +273,11 @@
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "06:30",
+              "note": null
+            },
+            {
+              "time": "10:30",
               "note": null
             }
           ]
@@ -311,7 +299,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:10:00 fri:10:00 saturday:18:00 sunday:06:30, 10:30"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:10:00 fri:06:30, 10:30 saturday:18:00 sunday:06:30, 10:30"
       },
       "church_id": "201000444",
       "match_method": "phone"
@@ -331,19 +319,19 @@
           ],
           "tue": [
             {
-              "time": "20:00",
+              "time": "19:00",
               "note": null
             }
           ],
           "wed": [
             {
-              "time": "20:00",
+              "time": "10:00",
               "note": null
             }
           ],
           "thu": [
             {
-              "time": "20:00",
+              "time": "19:00",
               "note": null
             }
           ],
@@ -375,7 +363,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:20:00 wed:20:00 thu:20:00 fri:10:00 saturday:16:00, 19:00 sunday:06:30, 11:00"
+        "raw": "mon:06:30 tue:19:00 wed:10:00 thu:19:00 fri:10:00 saturday:16:00, 19:00 sunday:06:30, 11:00"
       },
       "church_id": "201000445",
       "match_method": "phone"
@@ -531,13 +519,17 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "08:30",
+              "note": null
+            },
+            {
+              "time": "11:00",
               "note": null
             }
           ]
@@ -559,7 +551,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:30 sunday:08:30, 11:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:20:00 fri:08:30, 11:00 saturday:19:30 sunday:08:30, 11:00"
       },
       "church_id": "201000449",
       "match_method": "phone"
@@ -611,6 +603,10 @@
             {
               "time": "10:00",
               "note": null
+            },
+            {
+              "time": "10:30",
+              "note": null
             }
           ]
         },
@@ -647,7 +643,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:06:30, 10:00 thu:10:00, 19:30 fri:06:30, 10:00 saturday:10:00, 16:00, 19:00 sunday:07:00, 10:30, 16:30, 19:30"
+        "raw": "mon:06:30 tue:19:30 wed:06:30, 10:00 thu:10:00, 19:30 fri:06:30, 10:00, 10:30 saturday:10:00, 16:00, 19:00 sunday:07:00, 10:30, 16:30, 19:30"
       },
       "church_id": "201000450",
       "match_method": "phone"
@@ -667,10 +663,6 @@
           ],
           "tue": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
               "time": "19:30",
               "note": null
             }
@@ -683,13 +675,21 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
+              "time": "06:30",
+              "note": null
+            },
+            {
               "time": "10:00",
+              "note": null
+            },
+            {
+              "time": "16:00",
               "note": null
             }
           ]
@@ -715,7 +715,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:10:00, 19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:30 sunday:06:30, 10:00, 16:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:20:00 fri:06:30, 10:00, 16:00 saturday:19:30 sunday:06:30, 10:00, 16:00"
       },
       "church_id": "201000451",
       "match_method": "phone"
@@ -751,13 +751,13 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
               "note": null
             }
           ]
@@ -791,7 +791,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:10:00 tue:19:30 wed:10:00, 19:30 thu:19:30 fri:10:00 saturday:10:00, 19:00 sunday:07:30, 10:30, 16:00, 19:00"
+        "raw": "mon:10:00 tue:19:30 wed:10:00, 19:30 thu:20:00 fri:10:30 saturday:10:00, 19:00 sunday:07:30, 10:30, 16:00, 19:00"
       },
       "church_id": "201007073",
       "match_method": "phone"
@@ -870,7 +870,7 @@
           "mon": [],
           "tue": [
             {
-              "time": "10:00",
+              "time": "19:30",
               "note": null
             }
           ],
@@ -882,13 +882,17 @@
           ],
           "thu": [
             {
-              "time": "10:00",
+              "time": "21:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "08:00",
+              "note": null
+            },
+            {
+              "time": "10:30",
               "note": null
             }
           ]
@@ -914,7 +918,7 @@
           }
         ],
         "special": [],
-        "raw": "tue:10:00 wed:10:00 thu:10:00 fri:10:00 saturday:16:00, 19:00 sunday:08:00, 10:30"
+        "raw": "tue:19:30 wed:10:00 thu:21:00 fri:08:00, 10:30 saturday:16:00, 19:00 sunday:08:00, 10:30"
       },
       "church_id": "201000452",
       "match_method": "phone"
@@ -952,7 +956,7 @@
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "09:00",
               "note": null
             }
           ]
@@ -978,7 +982,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:09:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:00 sunday:09:00, 11:00, 19:00"
+        "raw": "mon:09:00 tue:19:30 wed:10:00 thu:19:30 fri:09:00 saturday:19:00 sunday:09:00, 11:00, 19:00"
       },
       "church_id": "201000453",
       "match_method": "phone"
@@ -1164,7 +1168,11 @@
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "09:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
               "note": null
             },
             {
@@ -1206,7 +1214,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:10:00, 19:00 wed:06:00, 10:00 thu:10:00, 19:00 fri:10:00, 19:00 saturday:10:00, 16:00, 19:00 sunday:07:00, 09:00, 11:00, 19:00"
+        "raw": "mon:06:00 tue:10:00, 19:00 wed:06:00, 10:00 thu:10:00, 19:00 fri:09:00, 11:00, 19:00 saturday:10:00, 16:00, 19:00 sunday:07:00, 09:00, 11:00, 19:00"
       },
       "church_id": "201000456",
       "match_method": "name"
@@ -1306,22 +1314,22 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "09:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
               "note": null
             }
           ]
         },
         "saturday": [
-          {
-            "time": "16:00",
-            "note": null
-          },
           {
             "time": "19:30",
             "note": null
@@ -1342,7 +1350,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:16:00, 19:30 sunday:09:00, 11:00, 18:00"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:20:00 fri:09:00, 11:00 saturday:19:30 sunday:09:00, 11:00, 18:00"
       },
       "church_id": "201000458",
       "match_method": "phone"
@@ -1528,11 +1536,11 @@
           ],
           "wed": [
             {
-              "time": "10:00",
+              "time": "06:00",
               "note": null
             },
             {
-              "time": "19:30",
+              "time": "10:00",
               "note": null
             }
           ],
@@ -1542,17 +1550,17 @@
               "note": null
             },
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "09:00",
               "note": null
             },
             {
-              "time": "19:30",
+              "time": "11:00",
               "note": null
             }
           ]
@@ -1590,7 +1598,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:10:00, 19:30 wed:10:00, 19:30 thu:10:00, 19:30 fri:10:00, 19:30 saturday:10:00, 16:00, 19:30 sunday:06:00, 09:00, 11:00, 19:30"
+        "raw": "mon:06:00 tue:10:00, 19:30 wed:06:00, 10:00 thu:10:00, 20:00 fri:09:00, 11:00 saturday:10:00, 16:00, 19:30 sunday:06:00, 09:00, 11:00, 19:30"
       },
       "church_id": "201000461",
       "match_method": "name"
@@ -1628,7 +1636,7 @@
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
               "note": null
             }
           ]
@@ -1650,7 +1658,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:30 sunday:10:30, 19:00"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:30 saturday:19:30 sunday:10:30, 19:00"
       },
       "church_id": "201000462",
       "match_method": "phone"
@@ -1682,13 +1690,13 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "11:00",
               "note": null
             }
           ]
@@ -1714,7 +1722,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:09:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:30 sunday:09:00, 11:00, 17:00"
+        "raw": "mon:09:00 tue:19:30 wed:10:00 thu:20:00 fri:11:00 saturday:19:30 sunday:09:00, 11:00, 17:00"
       },
       "church_id": "201000447",
       "match_method": "phone"
@@ -1758,7 +1766,7 @@
               "note": null
             },
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
@@ -1768,7 +1776,23 @@
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "09:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "16:00",
+              "note": null
+            },
+            {
+              "time": "19:00",
+              "note": null
+            },
+            {
+              "time": "21:00",
               "note": null
             }
           ]
@@ -1814,7 +1838,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:10:00, 19:30 wed:10:00, 19:30 thu:10:00, 19:30 fri:06:00, 10:00 saturday:10:00, 16:00, 19:00 sunday:06:00, 09:00, 11:00, 16:00, 19:00, 21:00"
+        "raw": "mon:06:00 tue:10:00, 19:30 wed:10:00, 19:30 thu:10:00, 20:00 fri:06:00, 09:00, 11:00, 16:00, 19:00, 21:00 saturday:10:00, 16:00, 19:00 sunday:06:00, 09:00, 11:00, 16:00, 19:00, 21:00"
       },
       "church_id": "201000463",
       "match_method": "phone"
@@ -1980,11 +2004,23 @@
             {
               "time": "19:30",
               "note": null
+            },
+            {
+              "time": "20:00",
+              "note": null
             }
           ],
           "fri": [
             {
+              "time": "09:00",
+              "note": null
+            },
+            {
               "time": "10:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
               "note": null
             }
           ]
@@ -2010,7 +2046,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:00 sunday:09:00, 11:00, 16:30"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30, 20:00 fri:09:00, 10:00, 11:00 saturday:19:00 sunday:09:00, 11:00, 16:30"
       },
       "church_id": "201000466",
       "match_method": "phone"
@@ -2494,21 +2530,17 @@
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "06:30",
+              "time": "10:00",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "19:30",
               "note": null
             }
           ]
@@ -2542,7 +2574,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:10:00, 19:30 wed:06:30, 10:00 thu:10:00, 19:30 fri:06:30, 10:00 saturday:10:00, 19:00 sunday:06:30, 10:00, 15:00, 19:00"
+        "raw": "mon:06:30 tue:10:00, 19:30 wed:06:30, 10:00 thu:20:00 fri:10:00, 19:30 saturday:10:00, 19:00 sunday:06:30, 10:00, 15:00, 19:00"
       },
       "church_id": "201000474",
       "match_method": "phone"
@@ -2770,13 +2802,17 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "18:00",
               "note": null
             }
           ]
@@ -2798,7 +2834,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:09:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:30 sunday:10:30, 18:00"
+        "raw": "mon:09:00 tue:19:30 wed:10:00 thu:20:00 fri:10:30, 18:00 saturday:19:30 sunday:10:30, 18:00"
       },
       "church_id": "201000478",
       "match_method": "phone"
@@ -2830,13 +2866,17 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "19:30",
               "note": null
             }
           ]
@@ -2862,7 +2902,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:16:00, 19:00 sunday:10:30, 19:00"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:20:00 fri:10:30, 19:30 saturday:16:00, 19:00 sunday:10:30, 19:00"
       },
       "church_id": "201000479",
       "match_method": "phone"
@@ -2971,10 +3011,6 @@
         },
         "saturday": [
           {
-            "time": "15:00",
-            "note": null
-          },
-          {
             "time": "18:30",
             "note": null
           }
@@ -2994,7 +3030,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:15:00, 18:30 sunday:07:00, 10:00, 18:30"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:18:30 sunday:07:00, 10:00, 18:30"
       },
       "church_id": "201000481",
       "match_method": "phone"
@@ -3112,7 +3148,7 @@
           ],
           "wed": [
             {
-              "time": "19:30",
+              "time": "10:00",
               "note": null
             }
           ],
@@ -3124,16 +3160,12 @@
           ],
           "fri": [
             {
-              "time": "19:30",
+              "time": "10:00",
               "note": null
             }
           ]
         },
         "saturday": [
-          {
-            "time": "15:30",
-            "note": null
-          },
           {
             "time": "18:30",
             "note": null
@@ -3150,7 +3182,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:19:30 thu:19:30 fri:19:30 saturday:15:30, 18:30 sunday:10:00, 18:30"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:18:30 sunday:10:00, 18:30"
       },
       "church_id": "201000483",
       "match_method": "phone"
@@ -3316,24 +3348,10 @@
               "note": null
             }
           ],
-          "thu": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "fri": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ]
+          "thu": [],
+          "fri": []
         },
         "saturday": [
-          {
-            "time": "16:00",
-            "note": null
-          },
           {
             "time": "19:30",
             "note": null
@@ -3354,7 +3372,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:16:00, 19:30 sunday:09:00, 11:00, 17:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 saturday:19:30 sunday:09:00, 11:00, 17:00"
       },
       "church_id": "201000485",
       "match_method": "phone"
@@ -3390,33 +3408,37 @@
             {
               "time": "10:00",
               "note": null
-            },
-            {
-              "time": "19:30",
-              "note": null
             }
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "06:00",
+              "time": "07:00",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "09:00",
               "note": null
             },
             {
-              "time": "19:30",
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "16:00",
+              "note": null
+            },
+            {
+              "time": "18:00",
+              "note": null
+            },
+            {
+              "time": "20:00",
               "note": null
             }
           ]
@@ -3424,10 +3446,6 @@
         "saturday": [
           {
             "time": "10:00",
-            "note": null
-          },
-          {
-            "time": "15:00",
             "note": null
           },
           {
@@ -3466,7 +3484,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:10:00, 19:30 wed:06:00, 10:00, 19:30 thu:10:00, 19:30 fri:06:00, 10:00, 19:30 saturday:10:00, 15:00, 16:00, 19:00 sunday:07:00, 09:00, 11:00, 16:00, 18:00, 20:00"
+        "raw": "mon:06:00 tue:10:00, 19:30 wed:06:00, 10:00 thu:20:00 fri:07:00, 09:00, 11:00, 16:00, 18:00, 20:00 saturday:10:00, 16:00, 19:00 sunday:07:00, 09:00, 11:00, 16:00, 18:00, 20:00"
       },
       "church_id": "201007887",
       "match_method": "phone"
@@ -3498,39 +3516,21 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "21:00",
+              "time": "10:00",
               "note": null
             }
           ]
         },
-        "saturday": [
-          {
-            "time": "19:30",
-            "note": null
-          }
-        ],
-        "sunday": [
-          {
-            "time": "10:00",
-            "note": null
-          },
-          {
-            "time": "15:00",
-            "note": null
-          },
-          {
-            "time": "19:30",
-            "note": null
-          }
-        ],
+        "saturday": [],
+        "sunday": [],
         "special": [],
-        "raw": "mon:10:00 tue:19:30 wed:10:00 thu:19:30 fri:21:00 saturday:19:30 sunday:10:00, 15:00, 19:30"
+        "raw": "mon:10:00 tue:19:30 wed:10:00 thu:20:00 fri:10:00"
       },
       "church_id": "201008059",
       "match_method": "phone"
@@ -3574,7 +3574,7 @@
               "note": null
             },
             {
-              "time": "19:30",
+              "time": "21:00",
               "note": null
             }
           ],
@@ -3584,7 +3584,19 @@
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "09:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "16:00",
+              "note": null
+            },
+            {
+              "time": "19:30",
               "note": null
             }
           ]
@@ -3592,10 +3604,6 @@
         "saturday": [
           {
             "time": "10:00",
-            "note": null
-          },
-          {
-            "time": "12:30",
             "note": null
           },
           {
@@ -3626,7 +3634,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:09:00 tue:10:00, 19:30 wed:06:30, 10:00 thu:10:00, 19:30 fri:06:30, 10:00 saturday:10:00, 12:30, 19:30 sunday:06:30, 09:00, 11:00, 16:00, 19:30"
+        "raw": "mon:09:00 tue:10:00, 19:30 wed:06:30, 10:00 thu:10:00, 21:00 fri:06:30, 09:00, 11:00, 16:00, 19:30 saturday:10:00, 19:30 sunday:06:30, 09:00, 11:00, 16:00, 19:30"
       },
       "church_id": "201000486",
       "match_method": "phone"
@@ -3702,7 +3710,7 @@
           ],
           "tue": [
             {
-              "time": "20:00",
+              "time": "19:30",
               "note": null
             }
           ],
@@ -3710,30 +3718,22 @@
             {
               "time": "10:00",
               "note": null
-            },
-            {
-              "time": "20:00",
-              "note": null
             }
           ],
           "thu": [
             {
-              "time": "20:00",
+              "time": "19:30",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "20:00",
+              "time": "10:00",
               "note": null
             }
           ]
         },
         "saturday": [
-          {
-            "time": "16:00",
-            "note": null
-          },
           {
             "time": "19:00",
             "note": null
@@ -3754,7 +3754,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:20:00 wed:10:00, 20:00 thu:20:00 fri:20:00 saturday:16:00, 19:00 sunday:09:00, 11:00, 19:30"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:00 sunday:09:00, 11:00, 19:30"
       },
       "church_id": "201000487",
       "match_method": "phone"
@@ -3850,13 +3850,17 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "21:00",
               "note": null
             }
           ],
           "fri": [
             {
               "time": "10:00",
+              "note": null
+            },
+            {
+              "time": "10:30",
               "note": null
             }
           ]
@@ -3878,7 +3882,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:17:00 sunday:08:30, 10:30"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:21:00 fri:10:00, 10:30 saturday:17:00 sunday:08:30, 10:30"
       },
       "church_id": "201000489",
       "match_method": "phone"
@@ -3898,10 +3902,6 @@
           ],
           "tue": [
             {
-              "time": "17:00",
-              "note": null
-            },
-            {
               "time": "19:30",
               "note": null
             }
@@ -3914,13 +3914,13 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
               "note": null
             }
           ]
@@ -3950,7 +3950,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:09:00 tue:17:00, 19:30 wed:10:00 thu:19:30 fri:10:00 saturday:16:00, 19:30 sunday:07:00, 10:30, 17:00"
+        "raw": "mon:09:00 tue:19:30 wed:10:00 thu:20:00 fri:10:30 saturday:16:00, 19:30 sunday:07:00, 10:30, 17:00"
       },
       "church_id": "201000490",
       "match_method": "phone"
@@ -4050,22 +4050,22 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "09:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
               "note": null
             }
           ]
         },
         "saturday": [
-          {
-            "time": "16:00",
-            "note": null
-          },
           {
             "time": "19:00",
             "note": null
@@ -4082,7 +4082,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:16:00, 19:00 sunday:09:00, 11:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:20:00 fri:09:00, 11:00 saturday:19:00 sunday:09:00, 11:00"
       },
       "church_id": "201000492",
       "match_method": "phone"
@@ -4350,7 +4350,7 @@
           ],
           "tue": [
             {
-              "time": "10:00",
+              "time": "19:30",
               "note": null
             }
           ],
@@ -4362,13 +4362,13 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "09:00",
               "note": null
             }
           ]
@@ -4390,7 +4390,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:07:00 tue:10:00 wed:10:00 thu:19:30 fri:10:00 saturday:16:30, 19:30 sunday:09:00"
+        "raw": "mon:07:00 tue:19:30 wed:10:00 thu:20:00 fri:09:00 saturday:16:30, 19:30 sunday:09:00"
       },
       "church_id": "201000496",
       "match_method": "phone"
@@ -4435,6 +4435,10 @@
         },
         "saturday": [
           {
+            "time": "15:00",
+            "note": null
+          },
+          {
             "time": "19:00",
             "note": null
           }
@@ -4454,7 +4458,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:00 sunday:09:00, 11:00, 19:00"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:15:00, 19:00 sunday:09:00, 11:00, 19:00"
       },
       "church_id": "201007949",
       "match_method": "phone"
@@ -4670,7 +4674,7 @@
           ],
           "tue": [
             {
-              "time": "10:00",
+              "time": "19:30",
               "note": null
             }
           ],
@@ -4682,7 +4686,7 @@
           ],
           "thu": [
             {
-              "time": "10:00",
+              "time": "19:30",
               "note": null
             }
           ],
@@ -4714,7 +4718,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:10:00 wed:10:00 thu:10:00 fri:10:00 saturday:19:30 sunday:08:00, 10:00, 16:00"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:30 sunday:08:00, 10:00, 16:00"
       },
       "church_id": "201007948",
       "match_method": "phone"
@@ -4728,7 +4732,7 @@
         "weekday": {
           "mon": [
             {
-              "time": "19:30",
+              "time": "09:00",
               "note": null
             }
           ],
@@ -4740,19 +4744,19 @@
           ],
           "wed": [
             {
-              "time": "19:30",
+              "time": "10:30",
               "note": null
             }
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "19:30",
+              "time": "10:30",
               "note": null
             }
           ]
@@ -4774,7 +4778,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:19:30 tue:19:30 wed:19:30 thu:19:30 fri:19:30 saturday:19:30 sunday:08:30, 10:30"
+        "raw": "mon:09:00 tue:19:30 wed:10:30 thu:20:00 fri:10:30 saturday:19:30 sunday:08:30, 10:30"
       },
       "church_id": "201000501",
       "match_method": "phone"
@@ -4874,21 +4878,21 @@
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "06:30",
+              "time": "10:30",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "16:00",
+              "note": null
+            },
+            {
+              "time": "18:00",
               "note": null
             }
           ]
@@ -4922,7 +4926,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:10:00, 19:30 wed:06:30, 10:00 thu:10:00, 19:30 fri:06:30, 10:00 saturday:16:00, 19:30 sunday:07:00, 10:30, 16:00, 18:00"
+        "raw": "mon:06:30 tue:10:00, 19:30 wed:06:30, 10:00 thu:20:00 fri:10:30, 16:00, 18:00 saturday:16:00, 19:30 sunday:07:00, 10:30, 16:00, 18:00"
       },
       "church_id": "201000503",
       "match_method": "phone"
@@ -4958,17 +4962,21 @@
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "08:30",
+              "note": null
+            },
+            {
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "19:00",
               "note": null
             }
           ]
@@ -5006,7 +5014,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00, 19:30 thu:10:00, 19:30 fri:10:00 saturday:10:00, 19:00 sunday:06:30, 08:30, 10:30, 16:00, 19:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00, 19:30 thu:20:00 fri:08:30, 10:30, 19:00 saturday:10:00, 19:00 sunday:06:30, 08:30, 10:30, 16:00, 19:00"
       },
       "church_id": "201000504",
       "match_method": "phone"
@@ -5042,17 +5050,25 @@
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "08:30",
+              "note": null
+            },
+            {
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "16:00",
+              "note": null
+            },
+            {
+              "time": "19:30",
               "note": null
             }
           ]
@@ -5094,7 +5110,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:10:00, 19:30 wed:10:00 thu:10:00, 19:30 fri:10:00 saturday:10:00, 16:00, 19:30 sunday:06:30, 08:30, 10:30, 16:00, 19:30"
+        "raw": "mon:06:30 tue:10:00, 19:30 wed:10:00 thu:20:00 fri:08:30, 10:30, 16:00, 19:30 saturday:10:00, 16:00, 19:30 sunday:06:30, 08:30, 10:30, 16:00, 19:30"
       },
       "church_id": "201000505",
       "match_method": "phone"
@@ -5198,21 +5214,17 @@
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "06:00",
+              "time": "11:00",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "15:00",
               "note": null
             }
           ]
@@ -5246,7 +5258,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:06:00, 10:00 thu:10:00, 19:30 fri:06:00, 10:00 saturday:10:00, 19:30 sunday:07:00, 11:00, 15:00, 19:30"
+        "raw": "mon:06:00 tue:19:30 wed:06:00, 10:00 thu:20:00 fri:11:00, 15:00 saturday:10:00, 19:30 sunday:07:00, 11:00, 15:00, 19:30"
       },
       "church_id": "201000507",
       "match_method": "phone"
@@ -5368,23 +5380,27 @@
               "note": null
             },
             {
-              "time": "20:00",
+              "time": "19:30",
               "note": null
             }
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "20:00",
+              "time": "21:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "09:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "19:30",
               "note": null
             }
           ]
@@ -5418,7 +5434,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:09:00 tue:19:30 wed:10:00, 20:00 thu:10:00, 20:00 fri:10:00 saturday:10:00, 16:00, 19:30 sunday:09:00, 11:00, 19:30"
+        "raw": "mon:09:00 tue:19:30 wed:10:00, 19:30 thu:21:00 fri:09:00, 11:00, 19:30 saturday:10:00, 16:00, 19:30 sunday:09:00, 11:00, 19:30"
       },
       "church_id": "201000509",
       "match_method": "name"
@@ -5514,13 +5530,13 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "11:00",
               "note": null
             }
           ]
@@ -5542,7 +5558,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:10:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:18:00 sunday:08:00, 11:00"
+        "raw": "mon:10:00 tue:19:30 wed:10:00 thu:20:00 fri:11:00 saturday:18:00 sunday:08:00, 11:00"
       },
       "church_id": "201000511",
       "match_method": "phone"
@@ -5557,8 +5573,22 @@
           "mon": [],
           "tue": [],
           "wed": [],
-          "thu": [],
-          "fri": []
+          "thu": [
+            {
+              "time": "20:00",
+              "note": null
+            }
+          ],
+          "fri": [
+            {
+              "time": "07:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
+              "note": null
+            }
+          ]
         },
         "saturday": [
           {
@@ -5577,7 +5607,7 @@
           }
         ],
         "special": [],
-        "raw": "saturday:19:30 sunday:07:00, 10:00"
+        "raw": "thu:20:00 fri:07:00, 11:00 saturday:19:30 sunday:07:00, 10:00"
       },
       "church_id": "201000512",
       "match_method": "name"
@@ -5687,6 +5717,10 @@
             {
               "time": "19:30",
               "note": null
+            },
+            {
+              "time": "20:00",
+              "note": null
             }
           ],
           "fri": [
@@ -5695,7 +5729,19 @@
               "note": null
             },
             {
+              "time": "09:00",
+              "note": null
+            },
+            {
               "time": "10:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "16:00",
               "note": null
             }
           ]
@@ -5729,7 +5775,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00, 09:00 tue:10:00, 19:30 wed:06:00, 10:00 thu:10:00, 19:30 fri:06:00, 10:00 saturday:10:00, 19:30 sunday:09:00, 11:00, 16:00, 19:00"
+        "raw": "mon:06:00, 09:00 tue:10:00, 19:30 wed:06:00, 10:00 thu:10:00, 19:30, 20:00 fri:06:00, 09:00, 10:00, 11:00, 16:00 saturday:10:00, 19:30 sunday:09:00, 11:00, 16:00, 19:00"
       },
       "church_id": "201000457",
       "match_method": "name"
@@ -5869,25 +5915,29 @@
           ],
           "thu": [
             {
-              "time": "06:00",
-              "note": null
-            },
-            {
               "time": "10:00",
               "note": null
             },
             {
-              "time": "19:30",
+              "time": "21:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "06:00",
+              "time": "09:00",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "17:00",
+              "note": null
+            },
+            {
+              "time": "19:30",
               "note": null
             }
           ]
@@ -5937,7 +5987,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:06:00, 10:00 wed:06:00, 10:00, 19:30 thu:06:00, 10:00, 19:30 fri:06:00, 10:00 saturday:06:00, 10:00, 15:30, 19:30 sunday:06:00, 09:00, 11:00, 12:50, 17:00, 19:30"
+        "raw": "mon:06:00 tue:06:00, 10:00 wed:06:00, 10:00, 19:30 thu:10:00, 21:00 fri:09:00, 11:00, 17:00, 19:30 saturday:06:00, 10:00, 15:30, 19:30 sunday:06:00, 09:00, 11:00, 12:50, 17:00, 19:30"
       },
       "church_id": "201000515",
       "match_method": "phone"
@@ -5952,10 +6002,6 @@
           "mon": [
             {
               "time": "06:00",
-              "note": null
-            },
-            {
-              "time": "08:00",
               "note": null
             }
           ],
@@ -5985,29 +6031,25 @@
           ],
           "thu": [
             {
-              "time": "06:00",
-              "note": null
-            },
-            {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "06:00",
+              "time": "08:30",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "11:00",
               "note": null
             },
             {
-              "time": "19:30",
+              "time": "15:00",
+              "note": null
+            },
+            {
+              "time": "18:00",
               "note": null
             }
           ]
@@ -6044,11 +6086,11 @@
             "note": null
           },
           {
-            "time": "15:00",
+            "time": "13:00",
             "note": null
           },
           {
-            "time": "15:01",
+            "time": "15:00",
             "note": null
           },
           {
@@ -6061,7 +6103,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00, 08:00 tue:06:00, 10:00, 19:30 wed:06:00, 10:00 thu:06:00, 10:00, 19:30 fri:06:00, 10:00, 19:30 saturday:06:00, 10:00, 16:00, 19:30 sunday:06:00, 08:30, 11:00, 15:00, 15:01, 18:00, 21:00"
+        "raw": "mon:06:00 tue:06:00, 10:00, 19:30 wed:06:00, 10:00 thu:20:00 fri:08:30, 11:00, 15:00, 18:00 saturday:06:00, 10:00, 16:00, 19:30 sunday:06:00, 08:30, 11:00, 13:00, 15:00, 18:00, 21:00"
       },
       "church_id": "201000516",
       "match_method": "phone"
@@ -6101,21 +6143,21 @@
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "06:00",
+              "time": "09:00",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "19:00",
               "note": null
             }
           ]
@@ -6153,7 +6195,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:10:00, 19:30 wed:06:00, 10:00 thu:10:00, 19:30 fri:06:00, 10:00 saturday:10:00, 19:00 sunday:06:30, 09:00, 11:00, 16:00, 19:00"
+        "raw": "mon:06:00 tue:10:00, 19:30 wed:06:00, 10:00 thu:20:00 fri:09:00, 11:00, 19:00 saturday:10:00, 19:00 sunday:06:30, 09:00, 11:00, 16:00, 19:00"
       },
       "church_id": "201000565",
       "match_method": "name"
@@ -6193,21 +6235,21 @@
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "06:30",
+              "time": "09:00",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "16:00",
               "note": null
             }
           ]
@@ -6249,7 +6291,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:10:00, 19:30 wed:06:30, 10:00 thu:10:00, 19:30 fri:06:30, 10:00 saturday:10:00, 16:00, 19:00 sunday:06:30, 09:00, 11:00, 16:00, 19:00"
+        "raw": "mon:06:30 tue:10:00, 19:30 wed:06:30, 10:00 thu:20:00 fri:09:00, 11:00, 16:00 saturday:10:00, 16:00, 19:00 sunday:06:30, 09:00, 11:00, 16:00, 19:00"
       },
       "church_id": "201000593",
       "match_method": "phone"
@@ -6367,11 +6409,23 @@
             {
               "time": "10:00",
               "note": null
+            },
+            {
+              "time": "20:00",
+              "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "15:00",
+              "note": null
+            },
+            {
+              "time": "19:00",
               "note": null
             }
           ]
@@ -6405,7 +6459,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:09:00 tue:19:30 wed:10:00, 19:30 thu:10:00 fri:10:00 saturday:10:00, 19:00 sunday:08:00, 11:00, 15:00, 19:00"
+        "raw": "mon:09:00 tue:19:30 wed:10:00, 19:30 thu:10:00, 20:00 fri:11:00, 15:00, 19:00 saturday:10:00, 19:00 sunday:08:00, 11:00, 15:00, 19:00"
       },
       "church_id": "201000518",
       "match_method": "phone"
@@ -6449,34 +6503,34 @@
           ],
           "thu": [
             {
-              "time": "06:00",
+              "time": "10:00",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "21:00",
+              "note": null
+            }
+          ],
+          "fri": [
+            {
+              "time": "09:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "15:00",
               "note": null
             },
             {
               "time": "19:30",
               "note": null
             }
-          ],
-          "fri": [
-            {
-              "time": "06:00",
-              "note": null
-            },
-            {
-              "time": "10:00",
-              "note": null
-            }
           ]
         },
         "saturday": [
-          {
-            "time": "06:00",
-            "note": null
-          },
           {
             "time": "10:00",
             "note": null
@@ -6509,7 +6563,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:06:00, 10:00, 19:30 wed:06:00, 10:00 thu:06:00, 10:00, 19:30 fri:06:00, 10:00 saturday:06:00, 10:00, 19:30 sunday:06:00, 09:00, 11:00, 15:00, 19:30"
+        "raw": "mon:06:00 tue:06:00, 10:00, 19:30 wed:06:00, 10:00 thu:10:00, 21:00 fri:09:00, 11:00, 15:00, 19:30 saturday:10:00, 19:30 sunday:06:00, 09:00, 11:00, 15:00, 19:30"
       },
       "church_id": "201000519",
       "match_method": "phone"
@@ -6541,13 +6595,13 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "11:00",
               "note": null
             }
           ]
@@ -6569,7 +6623,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:08:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:00 sunday:09:00, 11:00"
+        "raw": "mon:08:00 tue:19:30 wed:10:00 thu:20:00 fri:11:00 saturday:19:00 sunday:09:00, 11:00"
       },
       "church_id": "201000520",
       "match_method": "phone"
@@ -6688,13 +6742,13 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "11:00",
               "note": null
             }
           ]
@@ -6712,7 +6766,7 @@
           }
         ],
         "special": [],
-        "raw": "tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:30 sunday:11:00"
+        "raw": "tue:19:30 wed:10:00 thu:20:00 fri:11:00 saturday:19:30 sunday:11:00"
       },
       "church_id": "201006307",
       "match_method": "phone"
@@ -6876,7 +6930,7 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
@@ -6904,7 +6958,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:09:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:17:00 sunday:09:00, 11:00"
+        "raw": "mon:09:00 tue:19:30 wed:10:00 thu:20:00 fri:10:00 saturday:17:00 sunday:09:00, 11:00"
       },
       "church_id": "201000524",
       "match_method": "phone"
@@ -6996,13 +7050,13 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "11:00",
               "note": null
             }
           ]
@@ -7028,7 +7082,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:18:00 sunday:09:00, 11:00, 17:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:20:00 fri:11:00 saturday:18:00 sunday:09:00, 11:00, 17:00"
       },
       "church_id": "201007921",
       "match_method": "phone"
@@ -7064,17 +7118,21 @@
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "21:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "09:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "19:00",
               "note": null
             }
           ]
@@ -7112,7 +7170,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00, 19:30 thu:10:00, 19:30 fri:10:00 saturday:10:00, 15:00, 19:00 sunday:06:30, 09:00, 11:00, 19:00"
+        "raw": "mon:06:30 tue:19:30 wed:10:00, 19:30 thu:21:00 fri:09:00, 11:00, 19:00 saturday:10:00, 15:00, 19:00 sunday:06:30, 09:00, 11:00, 19:00"
       },
       "church_id": "201000525",
       "match_method": "phone"
@@ -7216,25 +7274,29 @@
           ],
           "thu": [
             {
-              "time": "06:00",
-              "note": null
-            },
-            {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "06:00",
+              "time": "07:00",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "09:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "15:00",
+              "note": null
+            },
+            {
+              "time": "19:00",
               "note": null
             }
           ]
@@ -7276,7 +7338,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00, 10:00 tue:06:00, 10:00 wed:06:00, 10:00 thu:06:00, 10:00, 19:30 fri:06:00, 10:00 saturday:10:00, 19:00 sunday:07:00, 09:00, 11:00, 15:00, 19:00, 21:00"
+        "raw": "mon:06:00, 10:00 tue:06:00, 10:00 wed:06:00, 10:00 thu:20:00 fri:07:00, 09:00, 11:00, 15:00, 19:00 saturday:10:00, 19:00 sunday:07:00, 09:00, 11:00, 15:00, 19:00, 21:00"
       },
       "church_id": "201000527",
       "match_method": "phone"
@@ -7525,7 +7587,7 @@
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
               "note": null
             }
           ]
@@ -7551,7 +7613,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:16:00, 19:30 sunday:07:00, 10:30"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:30 saturday:16:00, 19:30 sunday:07:00, 10:30"
       },
       "church_id": "201007072",
       "match_method": "phone"
@@ -7570,10 +7632,6 @@
             }
           ],
           "tue": [
-            {
-              "time": "08:00",
-              "note": null
-            },
             {
               "time": "10:00",
               "note": null
@@ -7595,17 +7653,21 @@
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "08:30",
+              "note": null
+            },
+            {
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "19:30",
               "note": null
             }
           ]
@@ -7643,7 +7705,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:08:00, 10:00, 19:30 wed:06:30, 10:00 thu:10:00, 19:30 fri:10:00 saturday:10:00, 16:00, 19:30 sunday:06:30, 08:30, 10:30, 19:30"
+        "raw": "mon:06:30 tue:10:00, 19:30 wed:06:30, 10:00 thu:20:00 fri:08:30, 10:30, 19:30 saturday:10:00, 16:00, 19:30 sunday:06:30, 08:30, 10:30, 19:30"
       },
       "church_id": "201000532",
       "match_method": "phone"
@@ -7710,12 +7772,7 @@
       "source_url": "http://www.casuwon.or.kr/parish/parish/2?serial=13010&church=서호",
       "mass": {
         "weekday": {
-          "mon": [
-            {
-              "time": "06:30",
-              "note": null
-            }
-          ],
+          "mon": [],
           "tue": [
             {
               "time": "19:30",
@@ -7730,13 +7787,13 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
               "note": null
             }
           ]
@@ -7754,7 +7811,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:30 sunday:10:30"
+        "raw": "tue:19:30 wed:10:00 thu:20:00 fri:10:30 saturday:19:30 sunday:10:30"
       },
       "church_id": "201000533",
       "match_method": "phone"
@@ -7792,7 +7849,11 @@
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "08:00",
+              "note": null
+            },
+            {
+              "time": "10:30",
               "note": null
             }
           ]
@@ -7826,7 +7887,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:10:00, 16:00, 19:30 sunday:08:00, 10:30, 17:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:08:00, 10:30 saturday:10:00, 16:00, 19:30 sunday:08:00, 10:30, 17:00"
       },
       "church_id": "201000534",
       "match_method": "phone"
@@ -7864,7 +7925,11 @@
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "19:30",
               "note": null
             }
           ]
@@ -7890,7 +7955,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:15:00, 19:30 sunday:10:30, 19:30"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:30, 19:30 saturday:15:00, 19:30 sunday:10:30, 19:30"
       },
       "church_id": "201000535",
       "match_method": "phone"
@@ -7917,10 +7982,6 @@
           "wed": [
             {
               "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "20:00",
               "note": null
             }
           ],
@@ -7954,7 +8015,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:00 wed:10:00, 20:00 thu:19:00 fri:10:00 saturday:19:00 sunday:10:30, 15:30"
+        "raw": "mon:06:00 tue:19:00 wed:10:00 thu:19:00 fri:10:00 saturday:19:00 sunday:10:30, 15:30"
       },
       "church_id": "201008567",
       "match_method": "phone"
@@ -7998,13 +8059,17 @@
               "note": null
             },
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "08:00",
+              "note": null
+            },
+            {
+              "time": "10:30",
               "note": null
             },
             {
@@ -8029,10 +8094,6 @@
             "note": null
           },
           {
-            "time": "09:00",
-            "note": null
-          },
-          {
             "time": "10:30",
             "note": null
           },
@@ -8046,7 +8107,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:10:00, 19:30 wed:06:00, 10:00 thu:10:00, 19:30 fri:10:00, 19:30 saturday:10:00, 19:30 sunday:08:00, 09:00, 10:30, 15:30, 19:30"
+        "raw": "mon:06:00 tue:10:00, 19:30 wed:06:00, 10:00 thu:10:00, 20:00 fri:08:00, 10:30, 19:30 saturday:10:00, 19:30 sunday:08:00, 10:30, 15:30, 19:30"
       },
       "church_id": "201000536",
       "match_method": "phone"
@@ -8082,17 +8143,17 @@
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "08:30",
+              "note": null
+            },
+            {
+              "time": "11:00",
               "note": null
             }
           ]
@@ -8126,7 +8187,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:10:00, 19:30 wed:10:00 thu:10:00, 19:30 fri:10:00 saturday:15:00, 19:00 sunday:06:30, 08:30, 11:00, 18:00"
+        "raw": "mon:06:00 tue:10:00, 19:30 wed:10:00 thu:20:00 fri:08:30, 11:00 saturday:15:00, 19:00 sunday:06:30, 08:30, 11:00, 18:00"
       },
       "church_id": "201000537",
       "match_method": "phone"
@@ -8152,19 +8213,23 @@
           ],
           "wed": [
             {
-              "time": "19:00",
+              "time": "10:00",
               "note": null
             }
           ],
           "thu": [
             {
-              "time": "06:30",
+              "time": "21:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "19:00",
               "note": null
             }
           ]
@@ -8190,7 +8255,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:00 wed:19:00 thu:06:30 fri:10:00 saturday:17:00 sunday:06:30, 10:30, 19:00"
+        "raw": "mon:06:30 tue:19:00 wed:10:00 thu:21:00 fri:10:30, 19:00 saturday:17:00 sunday:06:30, 10:30, 19:00"
       },
       "church_id": "201000538",
       "match_method": "phone"
@@ -8480,10 +8545,6 @@
             {
               "time": "19:30",
               "note": null
-            },
-            {
-              "time": "19:30",
-              "note": null
             }
           ],
           "fri": [
@@ -8514,7 +8575,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30, 19:30 fri:10:00 saturday:17:00 sunday:09:00, 11:00, 17:00"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:17:00 sunday:09:00, 11:00, 17:00"
       },
       "church_id": "201000541",
       "match_method": "phone"
@@ -8667,7 +8728,11 @@
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "09:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
               "note": null
             }
           ]
@@ -8693,7 +8758,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:18:00 sunday:09:00, 11:00, 19:30"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:09:00, 11:00 saturday:18:00 sunday:09:00, 11:00, 19:30"
       },
       "church_id": "201000543",
       "match_method": "phone"
@@ -8748,10 +8813,6 @@
             "note": null
           },
           {
-            "time": "07:00",
-            "note": null
-          },
-          {
             "time": "09:00",
             "note": null
           },
@@ -8765,7 +8826,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:10:00 tue:19:00 wed:10:00 thu:19:00 fri:10:00 saturday:19:00 sunday:07:00, 07:00, 09:00, 11:00, 17:00"
+        "raw": "mon:10:00 tue:19:00 wed:10:00 thu:19:00 fri:10:00 saturday:19:00 sunday:07:00, 09:00, 11:00, 17:00"
       },
       "church_id": "201000544",
       "match_method": "phone"
@@ -8877,17 +8938,21 @@
               "note": null
             },
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "06:30",
+              "time": "09:00",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "16:00",
               "note": null
             }
           ]
@@ -8925,7 +8990,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:09:00 tue:10:00, 19:30 wed:06:30, 10:00 thu:10:00, 19:30 fri:06:30, 10:00 saturday:10:00, 19:00 sunday:06:30, 09:00, 11:00, 15:00, 19:00"
+        "raw": "mon:09:00 tue:10:00, 19:30 wed:06:30, 10:00 thu:10:00, 20:00 fri:09:00, 11:00, 16:00 saturday:10:00, 19:00 sunday:06:30, 09:00, 11:00, 15:00, 19:00"
       },
       "church_id": "201000546",
       "match_method": "phone"
@@ -9263,11 +9328,19 @@
           ],
           "fri": [
             {
-              "time": "06:30",
+              "time": "08:30",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "15:00",
+              "note": null
+            },
+            {
+              "time": "19:00",
               "note": null
             }
           ]
@@ -9301,7 +9374,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:10:00, 19:30 wed:06:30, 10:00 thu:19:30 fri:06:30, 10:00 saturday:19:00 sunday:06:30, 08:30, 10:30, 15:00, 19:00"
+        "raw": "mon:06:30 tue:10:00, 19:30 wed:06:30, 10:00 thu:19:30 fri:08:30, 10:30, 15:00, 19:00 saturday:19:00 sunday:06:30, 08:30, 10:30, 15:00, 19:00"
       },
       "church_id": "201000552",
       "match_method": "name"
@@ -9329,10 +9402,6 @@
             {
               "time": "10:00",
               "note": null
-            },
-            {
-              "time": "19:30",
-              "note": null
             }
           ],
           "thu": [
@@ -9343,7 +9412,7 @@
           ],
           "fri": [
             {
-              "time": "19:30",
+              "time": "10:00",
               "note": null
             }
           ]
@@ -9365,7 +9434,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00, 19:30 thu:19:30 fri:19:30 saturday:16:00, 19:30 sunday:10:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:16:00, 19:30 sunday:10:00"
       },
       "church_id": "201008351",
       "match_method": "phone"
@@ -9461,13 +9530,17 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "16:00",
               "note": null
             }
           ]
@@ -9501,7 +9574,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:09:00 tue:10:00, 19:30 wed:10:00 thu:19:30 fri:10:00 saturday:16:00, 19:00 sunday:07:00, 10:30, 16:00, 19:00"
+        "raw": "mon:09:00 tue:10:00, 19:30 wed:10:00 thu:20:00 fri:10:30, 16:00 saturday:16:00, 19:00 sunday:07:00, 10:30, 16:00, 19:00"
       },
       "church_id": "201000554",
       "match_method": "phone"
@@ -9541,21 +9614,21 @@
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "21:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "06:30",
+              "time": "09:00",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "19:30",
               "note": null
             }
           ]
@@ -9593,7 +9666,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:10:00, 19:30 wed:06:30, 10:00 thu:10:00, 19:30 fri:06:30, 10:00 saturday:10:00, 16:00, 19:30 sunday:06:30, 09:00, 11:00, 19:30"
+        "raw": "mon:06:30 tue:10:00, 19:30 wed:06:30, 10:00 thu:21:00 fri:09:00, 11:00, 19:30 saturday:10:00, 16:00, 19:30 sunday:06:30, 09:00, 11:00, 19:30"
       },
       "church_id": "201000555",
       "match_method": "phone"
@@ -9625,17 +9698,17 @@
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "08:00",
+              "note": null
+            },
+            {
+              "time": "10:30",
               "note": null
             }
           ]
@@ -9665,7 +9738,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:09:00 tue:19:30 wed:10:00 thu:10:00, 19:30 fri:10:00 saturday:19:30 sunday:08:00, 10:30, 16:00, 19:30"
+        "raw": "mon:09:00 tue:19:30 wed:10:00 thu:20:00 fri:08:00, 10:30 saturday:19:30 sunday:08:00, 10:30, 16:00, 19:30"
       },
       "church_id": "201000556",
       "match_method": "phone"
@@ -9697,13 +9770,13 @@
           ],
           "thu": [
             {
-              "time": "19:00",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
               "note": null
             }
           ]
@@ -9725,7 +9798,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:07:00 tue:19:00 wed:10:00 thu:19:00 fri:10:00 saturday:17:00 sunday:07:00, 10:30"
+        "raw": "mon:07:00 tue:19:00 wed:10:00 thu:20:00 fri:10:30 saturday:17:00 sunday:07:00, 10:30"
       },
       "church_id": "201000557",
       "match_method": "phone"
@@ -9757,13 +9830,17 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "09:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
               "note": null
             }
           ]
@@ -9785,7 +9862,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:18:00 sunday:09:00, 11:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:20:00 fri:09:00, 11:00 saturday:18:00 sunday:09:00, 11:00"
       },
       "church_id": "201000558",
       "match_method": "phone"
@@ -9817,13 +9894,13 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "11:00",
               "note": null
             }
           ]
@@ -9836,16 +9913,12 @@
         ],
         "sunday": [
           {
-            "time": "09:00",
-            "note": null
-          },
-          {
-            "time": "11:00",
+            "time": "10:30",
             "note": null
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:00 sunday:09:00, 11:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:20:00 fri:11:00 saturday:19:00 sunday:10:30"
       },
       "church_id": "201000499",
       "match_method": "phone"
@@ -9893,26 +9966,22 @@
               "note": null
             },
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "06:00",
+              "time": "10:00",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "16:00",
               "note": null
             }
           ]
         },
         "saturday": [
-          {
-            "time": "06:00",
-            "note": null
-          },
           {
             "time": "19:30",
             "note": null
@@ -9929,7 +9998,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00, 10:00 tue:06:00, 19:30 wed:06:00, 10:00 thu:06:00, 19:30 fri:06:00, 10:00 saturday:06:00, 19:30 sunday:10:00, 16:00"
+        "raw": "mon:06:00, 10:00 tue:06:00, 19:30 wed:06:00, 10:00 thu:06:00, 20:00 fri:10:00, 16:00 saturday:19:30 sunday:10:00, 16:00"
       },
       "church_id": "201000559",
       "match_method": "phone"
@@ -9949,13 +10018,13 @@
           ],
           "tue": [
             {
-              "time": "20:00",
+              "time": "19:00",
               "note": null
             }
           ],
           "wed": [
             {
-              "time": "20:00",
+              "time": "10:00",
               "note": null
             }
           ],
@@ -9967,7 +10036,7 @@
           ],
           "fri": [
             {
-              "time": "20:00",
+              "time": "10:30",
               "note": null
             }
           ]
@@ -9989,7 +10058,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:20:00 wed:20:00 thu:20:00 fri:20:00 saturday:18:00 sunday:10:30, 16:00"
+        "raw": "mon:06:00 tue:19:00 wed:10:00 thu:20:00 fri:10:30 saturday:18:00 sunday:10:30, 16:00"
       },
       "church_id": "201000560",
       "match_method": "phone"
@@ -10021,13 +10090,17 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "17:00",
               "note": null
             }
           ]
@@ -10049,7 +10122,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:30 sunday:10:30, 17:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:20:00 fri:10:30, 17:00 saturday:19:30 sunday:10:30, 17:00"
       },
       "church_id": "201000561",
       "match_method": "phone"
@@ -10079,18 +10152,8 @@
               "note": null
             }
           ],
-          "thu": [
-            {
-              "time": "19:30",
-              "note": null
-            }
-          ],
-          "fri": [
-            {
-              "time": "10:00",
-              "note": null
-            }
-          ]
+          "thu": [],
+          "fri": []
         },
         "saturday": [
           {
@@ -10105,7 +10168,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:30 sunday:10:00"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 saturday:19:30 sunday:10:00"
       },
       "church_id": "201000562",
       "match_method": "phone"
@@ -10193,6 +10256,10 @@
           ],
           "tue": [
             {
+              "time": "10:00",
+              "note": null
+            },
+            {
               "time": "19:00",
               "note": null
             }
@@ -10205,7 +10272,7 @@
           ],
           "thu": [
             {
-              "time": "19:00",
+              "time": "20:00",
               "note": null
             }
           ],
@@ -10233,7 +10300,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:09:00 tue:19:00 wed:10:00 thu:19:00 fri:10:00 saturday:18:00 sunday:10:00, 18:00"
+        "raw": "mon:09:00 tue:10:00, 19:00 wed:10:00 thu:20:00 fri:10:00 saturday:18:00 sunday:10:00, 18:00"
       },
       "church_id": "201000564",
       "match_method": "phone"
@@ -10779,13 +10846,17 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "09:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
               "note": null
             }
           ]
@@ -10815,7 +10886,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:10:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:00 sunday:09:00, 11:00, 16:00, 19:00"
+        "raw": "mon:10:00 tue:19:30 wed:10:00 thu:20:00 fri:09:00, 11:00 saturday:19:00 sunday:09:00, 11:00, 16:00, 19:00"
       },
       "church_id": "201000574",
       "match_method": "phone"
@@ -10830,10 +10901,6 @@
           "mon": [
             {
               "time": "10:30",
-              "note": null
-            },
-            {
-              "time": "15:00",
               "note": null
             }
           ],
@@ -10851,22 +10918,18 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "09:00",
               "note": null
             }
           ]
         },
         "saturday": [
-          {
-            "time": "16:00",
-            "note": null
-          },
           {
             "time": "19:30",
             "note": null
@@ -10883,7 +10946,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:10:30, 15:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:16:00, 19:30 sunday:10:30, 19:00"
+        "raw": "mon:10:30 tue:19:30 wed:10:00 thu:20:00 fri:09:00 saturday:19:30 sunday:10:30, 19:00"
       },
       "church_id": "201000575",
       "match_method": "phone"
@@ -10915,13 +10978,17 @@
           ],
           "thu": [
             {
-              "time": "19:00",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "06:00",
+              "note": null
+            },
+            {
+              "time": "10:30",
               "note": null
             }
           ]
@@ -10947,7 +11014,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:00 wed:10:00 thu:19:00 fri:10:00 saturday:16:00, 19:00 sunday:06:00, 10:30"
+        "raw": "mon:06:00 tue:19:00 wed:10:00 thu:20:00 fri:06:00, 10:30 saturday:16:00, 19:00 sunday:06:00, 10:30"
       },
       "church_id": "201007150",
       "match_method": "phone"
@@ -11027,10 +11094,6 @@
             {
               "time": "06:00",
               "note": null
-            },
-            {
-              "time": "08:00",
-              "note": null
             }
           ],
           "tue": [
@@ -11055,11 +11118,7 @@
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
@@ -11069,7 +11128,15 @@
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "09:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "19:00",
               "note": null
             }
           ]
@@ -11081,6 +11148,10 @@
           },
           {
             "time": "16:00",
+            "note": null
+          },
+          {
+            "time": "19:00",
             "note": null
           }
         ],
@@ -11103,7 +11174,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00, 08:00 tue:10:00, 19:30 wed:06:00, 10:00 thu:10:00, 19:30 fri:06:00, 10:00 saturday:10:00, 16:00 sunday:06:00, 09:00, 11:00, 19:00"
+        "raw": "mon:06:00 tue:10:00, 19:30 wed:06:00, 10:00 thu:20:00 fri:06:00, 09:00, 11:00, 19:00 saturday:10:00, 16:00, 19:00 sunday:06:00, 09:00, 11:00, 19:00"
       },
       "church_id": "201000577",
       "match_method": "phone"
@@ -11129,7 +11200,7 @@
           ],
           "wed": [
             {
-              "time": "19:30",
+              "time": "10:00",
               "note": null
             }
           ],
@@ -11141,7 +11212,7 @@
           ],
           "fri": [
             {
-              "time": "19:30",
+              "time": "10:00",
               "note": null
             }
           ]
@@ -11167,7 +11238,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:19:30 thu:19:30 fri:19:30 saturday:16:00, 19:00 sunday:08:00, 11:00"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:16:00, 19:00 sunday:08:00, 11:00"
       },
       "church_id": "201000578",
       "match_method": "phone"
@@ -11263,18 +11334,22 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
               "note": null
             }
           ]
         },
         "saturday": [
+          {
+            "time": "10:00",
+            "note": null
+          },
           {
             "time": "19:30",
             "note": null
@@ -11291,7 +11366,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:10:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:30 sunday:07:00, 10:30"
+        "raw": "mon:10:00 tue:19:30 wed:10:00 thu:20:00 fri:10:30 saturday:10:00, 19:30 sunday:07:00, 10:30"
       },
       "church_id": "201000580",
       "match_method": "phone"
@@ -11389,7 +11464,11 @@
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "08:30",
+              "note": null
+            },
+            {
+              "time": "11:00",
               "note": null
             }
           ]
@@ -11415,7 +11494,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:30 sunday:08:30, 11:00, 16:00"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:08:30, 11:00 saturday:19:30 sunday:08:30, 11:00, 16:00"
       },
       "church_id": "201000582",
       "match_method": "phone"
@@ -11515,21 +11594,17 @@
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:00",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "06:30",
+              "time": "10:00",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "19:00",
               "note": null
             }
           ]
@@ -11563,7 +11638,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:10:00, 19:00 wed:06:30, 10:00 thu:10:00, 19:00 fri:06:30, 10:00 saturday:10:00, 19:00 sunday:07:00, 10:00, 15:00, 18:00"
+        "raw": "mon:06:30 tue:10:00, 19:00 wed:06:30, 10:00 thu:20:00 fri:10:00, 19:00 saturday:10:00, 19:00 sunday:07:00, 10:00, 15:00, 18:00"
       },
       "church_id": "201000583",
       "match_method": "phone"
@@ -11745,11 +11820,27 @@
             {
               "time": "19:30",
               "note": null
+            },
+            {
+              "time": "20:00",
+              "note": null
+            },
+            {
+              "time": "20:00",
+              "note": null
             }
           ],
           "fri": [
             {
               "time": "10:00",
+              "note": null
+            },
+            {
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "10:30",
               "note": null
             }
           ]
@@ -11771,7 +11862,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:10:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:18:00 sunday:08:00, 10:30"
+        "raw": "mon:10:00 tue:19:30 wed:10:00 thu:19:30, 20:00, 20:00 fri:10:00, 10:30, 10:30 saturday:18:00 sunday:08:00, 10:30"
       },
       "church_id": "201000586",
       "match_method": "phone"
@@ -11811,13 +11902,21 @@
               "note": null
             },
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "16:00",
+              "note": null
+            },
+            {
+              "time": "19:00",
               "note": null
             }
           ]
@@ -11851,7 +11950,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:06:30, 10:00 thu:10:00, 19:30 fri:10:00 saturday:10:00, 17:30 sunday:07:30, 10:30, 16:00, 19:00"
+        "raw": "mon:06:30 tue:19:30 wed:06:30, 10:00 thu:10:00, 20:00 fri:10:30, 16:00, 19:00 saturday:10:00, 17:30 sunday:07:30, 10:30, 16:00, 19:00"
       },
       "church_id": "201000587",
       "match_method": "phone"
@@ -11883,7 +11982,7 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
@@ -11915,7 +12014,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:18:30 sunday:07:00, 10:00, 17:00"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:20:00 fri:10:00 saturday:18:30 sunday:07:00, 10:00, 17:00"
       },
       "church_id": "201000588",
       "match_method": "phone"
@@ -11947,13 +12046,25 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "09:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "18:00",
+              "note": null
+            },
+            {
+              "time": "20:00",
               "note": null
             }
           ]
@@ -11987,7 +12098,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:09:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:16:00, 19:00 sunday:09:00, 11:00, 18:00, 20:00"
+        "raw": "mon:09:00 tue:19:30 wed:10:00 thu:20:00 fri:09:00, 11:00, 18:00, 20:00 saturday:16:00, 19:00 sunday:09:00, 11:00, 18:00, 20:00"
       },
       "church_id": "201007886",
       "match_method": "phone"
@@ -12027,21 +12138,21 @@
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "21:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "06:00",
+              "time": "09:00",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "19:30",
               "note": null
             }
           ]
@@ -12079,7 +12190,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:10:00, 19:30 wed:06:00, 10:00 thu:10:00, 19:30 fri:06:00, 10:00 saturday:10:00, 16:00, 19:30 sunday:06:00, 09:00, 11:00, 19:30"
+        "raw": "mon:06:00 tue:10:00, 19:30 wed:06:00, 10:00 thu:21:00 fri:09:00, 11:00, 19:30 saturday:10:00, 16:00, 19:30 sunday:06:00, 09:00, 11:00, 19:30"
       },
       "church_id": "201000589",
       "match_method": "name"
@@ -12111,13 +12222,13 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
               "note": null
             }
           ]
@@ -12140,18 +12251,10 @@
           {
             "time": "10:30",
             "note": null
-          },
-          {
-            "time": "10:30",
-            "note": null
-          },
-          {
-            "time": "20:00",
-            "note": null
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:16:00, 19:00 sunday:08:30, 10:30, 10:30, 20:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:20:00 fri:10:30 saturday:16:00, 19:00 sunday:08:30, 10:30"
       },
       "church_id": "201000590",
       "match_method": "phone"
@@ -12383,10 +12486,6 @@
           ],
           "tue": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
               "time": "19:30",
               "note": null
             }
@@ -12412,10 +12511,6 @@
         },
         "saturday": [
           {
-            "time": "16:00",
-            "note": null
-          },
-          {
             "time": "18:30",
             "note": null
           }
@@ -12435,7 +12530,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:10:00, 19:30 wed:10:00 thu:19:30 fri:10:00 saturday:16:00, 18:30 sunday:09:00, 11:00, 17:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:18:30 sunday:09:00, 11:00, 17:00"
       },
       "church_id": "201007151",
       "match_method": "phone"
@@ -12467,13 +12562,13 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "21:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "11:00",
               "note": null
             }
           ]
@@ -12495,7 +12590,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:18:00 sunday:11:00, 18:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:21:00 fri:11:00 saturday:18:00 sunday:11:00, 18:00"
       },
       "church_id": "201000595",
       "match_method": "phone"
@@ -12510,10 +12605,6 @@
           "mon": [
             {
               "time": "06:00",
-              "note": null
-            },
-            {
-              "time": "14:00",
               "note": null
             }
           ],
@@ -12549,11 +12640,19 @@
           ],
           "fri": [
             {
-              "time": "06:00",
+              "time": "09:00",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "16:00",
+              "note": null
+            },
+            {
+              "time": "19:00",
               "note": null
             }
           ]
@@ -12591,7 +12690,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00, 14:00 tue:10:00, 19:30 wed:06:00, 10:00 thu:10:00, 19:30 fri:06:00, 10:00 saturday:10:00, 19:30 sunday:06:00, 09:00, 11:00, 16:00, 19:00"
+        "raw": "mon:06:00 tue:10:00, 19:30 wed:06:00, 10:00 thu:10:00, 19:30 fri:09:00, 11:00, 16:00, 19:00 saturday:10:00, 19:30 sunday:06:00, 09:00, 11:00, 16:00, 19:00"
       },
       "church_id": "201000596",
       "match_method": "phone"
@@ -12687,13 +12786,13 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
               "note": null
             }
           ]
@@ -12711,7 +12810,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:18:00 sunday:10:30"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:20:00 fri:10:30 saturday:18:00 sunday:10:30"
       },
       "church_id": "201007264",
       "match_method": "phone"
@@ -13023,17 +13122,21 @@
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "09:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "18:00",
               "note": null
             }
           ]
@@ -13045,6 +13148,10 @@
           },
           {
             "time": "16:00",
+            "note": null
+          },
+          {
+            "time": "19:30",
             "note": null
           }
         ],
@@ -13067,7 +13174,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:10:00, 19:30 wed:06:00, 10:00 thu:10:00, 19:30 fri:10:00 saturday:10:00, 16:00 sunday:06:30, 09:00, 11:00, 18:00"
+        "raw": "mon:06:00 tue:10:00, 19:30 wed:06:00, 10:00 thu:20:00 fri:09:00, 11:00, 18:00 saturday:10:00, 16:00, 19:30 sunday:06:30, 09:00, 11:00, 18:00"
       },
       "church_id": "201000602",
       "match_method": "name"
@@ -13109,19 +13216,11 @@
             {
               "time": "10:00",
               "note": null
-            },
-            {
-              "time": "19:30",
-              "note": null
             }
           ],
           "fri": [
             {
               "time": "06:00",
-              "note": null
-            },
-            {
-              "time": "10:00",
               "note": null
             }
           ]
@@ -13154,12 +13253,12 @@
             "note": null
           },
           {
-            "time": "19:00",
+            "time": "19:30",
             "note": null
           }
         ],
         "special": [],
-        "raw": "mon:10:00 tue:19:30 wed:06:00, 10:00, 10:00 thu:10:00, 19:30 fri:06:00, 10:00 saturday:10:00, 19:00 sunday:07:00, 07:00, 10:30, 10:30, 19:00"
+        "raw": "mon:10:00 tue:19:30 wed:06:00, 10:00, 10:00 thu:10:00 fri:06:00 saturday:10:00, 19:00 sunday:07:00, 07:00, 10:30, 10:30, 19:30"
       },
       "church_id": "201000603",
       "match_method": "phone"
@@ -13253,35 +13352,27 @@
               "note": null
             },
             {
-              "time": "08:00",
-              "note": null
-            },
-            {
-              "time": "10:00",
-              "note": null
-            },
-            {
               "time": "10:00",
               "note": null
             }
           ],
           "thu": [
             {
-              "time": "06:00",
-              "note": null
-            },
-            {
-              "time": "19:00",
+              "time": "21:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "06:00",
+              "time": "08:30",
               "note": null
             },
             {
-              "time": "10:00",
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "19:00",
               "note": null
             }
           ]
@@ -13323,7 +13414,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:06:00, 19:00 wed:06:00, 08:00, 10:00, 10:00 thu:06:00, 19:00 fri:06:00, 10:00 saturday:06:00, 16:00, 19:00 sunday:06:00, 08:30, 10:30, 16:00, 19:00"
+        "raw": "mon:06:00 tue:06:00, 19:00 wed:06:00, 10:00 thu:21:00 fri:08:30, 10:30, 19:00 saturday:06:00, 16:00, 19:00 sunday:06:00, 08:30, 10:30, 16:00, 19:00"
       },
       "church_id": "201000440",
       "match_method": "phone"
@@ -13350,13 +13441,17 @@
           ],
           "thu": [
             {
-              "time": "10:00",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "17:00",
               "note": null
             }
           ]
@@ -13386,7 +13481,7 @@
           }
         ],
         "special": [],
-        "raw": "tue:19:30 wed:10:00 thu:10:00 fri:10:00 saturday:16:00, 19:30 sunday:07:00, 10:30, 17:00"
+        "raw": "tue:19:30 wed:10:00 thu:20:00 fri:10:30, 17:00 saturday:16:00, 19:30 sunday:07:00, 10:30, 17:00"
       },
       "church_id": "201000606",
       "match_method": "phone"
@@ -13574,13 +13669,21 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "08:30",
+              "note": null
+            },
+            {
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "17:00",
               "note": null
             }
           ]
@@ -13610,7 +13713,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:16:00, 19:30 sunday:08:30, 10:30, 17:00"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:20:00 fri:08:30, 10:30, 17:00 saturday:16:00, 19:30 sunday:08:30, 10:30, 17:00"
       },
       "church_id": "201000609",
       "match_method": "phone"
@@ -13744,7 +13847,11 @@
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "09:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
               "note": null
             }
           ]
@@ -13770,7 +13877,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:00 sunday:09:00, 11:00, 16:00"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:09:00, 11:00 saturday:19:00 sunday:09:00, 11:00, 16:00"
       },
       "church_id": "201000611",
       "match_method": "phone"
@@ -13860,19 +13967,19 @@
           ],
           "wed": [
             {
-              "time": "19:30",
+              "time": "10:00",
               "note": null
             }
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "21:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "19:30",
+              "time": "11:00",
               "note": null
             }
           ]
@@ -13894,7 +14001,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:19:30 thu:19:30 fri:19:30 saturday:18:00 sunday:08:00, 10:30"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:21:00 fri:11:00 saturday:18:00 sunday:08:00, 10:30"
       },
       "church_id": "201000613",
       "match_method": "phone"
@@ -13918,37 +14025,33 @@
               "note": null
             },
             {
-              "time": "20:00",
+              "time": "19:30",
               "note": null
             }
           ],
           "wed": [
-            {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "20:00",
-              "note": null
-            }
-          ],
-          "thu": [
-            {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "20:00",
-              "note": null
-            }
-          ],
-          "fri": [
             {
               "time": "06:00",
               "note": null
             },
             {
               "time": "10:00",
+              "note": null
+            }
+          ],
+          "thu": [
+            {
+              "time": "21:00",
+              "note": null
+            }
+          ],
+          "fri": [
+            {
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "16:00",
               "note": null
             }
           ]
@@ -13986,7 +14089,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:10:00, 20:00 wed:10:00, 20:00 thu:10:00, 20:00 fri:06:00, 10:00 saturday:10:00, 16:00, 19:00 sunday:06:30, 10:30, 16:00, 19:00"
+        "raw": "mon:06:00 tue:10:00, 19:30 wed:06:00, 10:00 thu:21:00 fri:10:30, 16:00 saturday:10:00, 16:00, 19:00 sunday:06:30, 10:30, 16:00, 19:00"
       },
       "church_id": "201000614",
       "match_method": "phone"
@@ -14018,7 +14121,7 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
@@ -14030,10 +14133,6 @@
           ]
         },
         "saturday": [
-          {
-            "time": "16:00",
-            "note": null
-          },
           {
             "time": "19:00",
             "note": null
@@ -14050,7 +14149,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:09:00 tue:19:30 wed:10:30 thu:19:30 fri:10:30 saturday:16:00, 19:00 sunday:08:30, 10:30"
+        "raw": "mon:09:00 tue:19:30 wed:10:30 thu:20:00 fri:10:30 saturday:19:00 sunday:08:30, 10:30"
       },
       "church_id": "201008374",
       "match_method": "phone"
@@ -14082,20 +14181,28 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "08:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "15:00",
               "note": null
             }
           ]
         },
         "saturday": [
           {
-            "time": "18:00",
+            "time": "19:30",
             "note": null
           }
         ],
@@ -14118,7 +14225,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:18:00 sunday:08:00, 11:00, 15:00, 19:30"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:20:00 fri:08:00, 11:00, 15:00 saturday:19:30 sunday:08:00, 11:00, 15:00, 19:30"
       },
       "church_id": "201000615",
       "match_method": "phone"
@@ -14150,23 +14257,32 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "19:00",
               "note": null
             }
           ]
         },
-        "saturday": [],
-        "sunday": [
+        "saturday": [
           {
-            "time": "08:30",
+            "time": "16:00",
             "note": null
           },
+          {
+            "time": "19:00",
+            "note": null
+          }
+        ],
+        "sunday": [
           {
             "time": "08:30",
             "note": null
@@ -14177,7 +14293,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 sunday:08:30, 08:30, 19:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:20:00 fri:11:00, 19:00 saturday:16:00, 19:00 sunday:08:30, 19:00"
       },
       "church_id": "201000616",
       "match_method": "phone"
@@ -14329,7 +14445,7 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
@@ -14357,7 +14473,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:10:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:17:00 sunday:10:00, 17:00"
+        "raw": "mon:10:00 tue:19:30 wed:10:00 thu:20:00 fri:10:00 saturday:17:00 sunday:10:00, 17:00"
       },
       "church_id": "201000618",
       "match_method": "phone"
@@ -14389,13 +14505,17 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "19:30",
               "note": null
             }
           ]
@@ -14421,7 +14541,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:18:30 sunday:09:00, 11:00, 19:30"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:20:00 fri:11:00, 19:30 saturday:18:30 sunday:09:00, 11:00, 19:30"
       },
       "church_id": "201000619",
       "match_method": "phone"
@@ -14453,13 +14573,13 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "11:00",
               "note": null
             }
           ]
@@ -14481,7 +14601,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:18:00 sunday:09:00, 11:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:20:00 fri:11:00 saturday:18:00 sunday:09:00, 11:00"
       },
       "church_id": "201000620",
       "match_method": "phone"
@@ -14513,13 +14633,13 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "11:00",
               "note": null
             }
           ]
@@ -14541,7 +14661,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:10:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:18:00 sunday:08:00, 11:00"
+        "raw": "mon:10:00 tue:19:30 wed:10:00 thu:20:00 fri:11:00 saturday:18:00 sunday:08:00, 11:00"
       },
       "church_id": "201000621",
       "match_method": "phone"
@@ -14617,6 +14737,10 @@
             {
               "time": "06:00",
               "note": null
+            },
+            {
+              "time": "14:00",
+              "note": null
             }
           ],
           "tue": [
@@ -14637,21 +14761,17 @@
           ],
           "thu": [
             {
-              "time": "10:00",
-              "note": null
-            },
-            {
-              "time": "19:30",
+              "time": "21:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "06:00",
               "note": null
             },
             {
-              "time": "19:30",
+              "time": "10:00",
               "note": null
             }
           ]
@@ -14693,7 +14813,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00, 19:30 thu:10:00, 19:30 fri:10:00, 19:30 saturday:10:00, 16:00, 19:30 sunday:06:30, 09:00, 11:00, 16:00, 19:30"
+        "raw": "mon:06:00, 14:00 tue:19:30 wed:10:00, 19:30 thu:21:00 fri:06:00, 10:00 saturday:10:00, 16:00, 19:30 sunday:06:30, 09:00, 11:00, 16:00, 19:30"
       },
       "church_id": "201000623",
       "match_method": "phone"
@@ -14719,7 +14839,7 @@
           ],
           "wed": [
             {
-              "time": "19:30",
+              "time": "10:00",
               "note": null
             }
           ],
@@ -14731,7 +14851,7 @@
           ],
           "fri": [
             {
-              "time": "19:30",
+              "time": "10:00",
               "note": null
             }
           ]
@@ -14757,7 +14877,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:19:30 thu:19:30 fri:19:30 saturday:18:00 sunday:06:00, 10:30, 18:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:18:00 sunday:06:00, 10:30, 18:00"
       },
       "church_id": "201000624",
       "match_method": "phone"
@@ -14789,13 +14909,13 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "11:00",
               "note": null
             }
           ]
@@ -14817,7 +14937,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:30 sunday:09:00, 11:00"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:20:00 fri:11:00 saturday:19:30 sunday:09:00, 11:00"
       },
       "church_id": "201000625",
       "match_method": "phone"
@@ -14981,13 +15101,21 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "08:00",
+              "note": null
+            },
+            {
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "16:00",
               "note": null
             }
           ]
@@ -15008,12 +15136,12 @@
             "note": null
           },
           {
-            "time": "16:00",
+            "time": "17:00",
             "note": null
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:00 sunday:08:00, 10:30, 16:00"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:20:00 fri:08:00, 10:30, 16:00 saturday:19:00 sunday:08:00, 10:30, 17:00"
       },
       "church_id": "201000628",
       "match_method": "phone"
@@ -15045,13 +15173,21 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "09:00",
+              "note": null
+            },
+            {
+              "time": "11:00",
+              "note": null
+            },
+            {
+              "time": "19:00",
               "note": null
             }
           ]
@@ -15081,7 +15217,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:00 sunday:09:00, 11:00, 16:00, 19:00"
+        "raw": "mon:06:00 tue:19:30 wed:10:00 thu:20:00 fri:09:00, 11:00, 19:00 saturday:19:00 sunday:09:00, 11:00, 16:00, 19:00"
       },
       "church_id": "201000629",
       "match_method": "phone"
@@ -15233,13 +15369,21 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "08:00",
+              "note": null
+            },
+            {
+              "time": "10:30",
+              "note": null
+            },
+            {
+              "time": "17:00",
               "note": null
             }
           ]
@@ -15265,7 +15409,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:17:30 sunday:08:00, 10:30, 17:00"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:20:00 fri:08:00, 10:30, 17:00 saturday:17:30 sunday:08:00, 10:30, 17:00"
       },
       "church_id": "201000632",
       "match_method": "phone"
@@ -15297,18 +15441,22 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "11:00",
               "note": null
             }
           ]
         },
         "saturday": [
+          {
+            "time": "16:00",
+            "note": null
+          },
           {
             "time": "19:00",
             "note": null
@@ -15325,7 +15473,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:19:00 sunday:09:00, 11:00"
+        "raw": "mon:06:30 tue:19:30 wed:10:00 thu:20:00 fri:11:00 saturday:16:00, 19:00 sunday:09:00, 11:00"
       },
       "church_id": "201007846",
       "match_method": "phone"
@@ -15367,17 +15515,9 @@
             {
               "time": "10:00",
               "note": null
-            },
-            {
-              "time": "19:30",
-              "note": null
             }
           ],
           "fri": [
-            {
-              "time": "10:00",
-              "note": null
-            },
             {
               "time": "19:30",
               "note": null
@@ -15413,7 +15553,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:07:00 tue:10:00, 19:30 wed:10:00, 19:30 thu:10:00, 19:30 fri:10:00, 19:30 saturday:10:00, 19:30 sunday:07:00, 10:00, 15:00, 18:30"
+        "raw": "mon:07:00 tue:10:00, 19:30 wed:10:00, 19:30 thu:10:00 fri:19:30 saturday:10:00, 19:30 sunday:07:00, 10:00, 15:00, 18:30"
       },
       "church_id": "201000633",
       "match_method": "phone"
@@ -15509,13 +15649,13 @@
           ],
           "thu": [
             {
-              "time": "19:30",
+              "time": "20:00",
               "note": null
             }
           ],
           "fri": [
             {
-              "time": "10:00",
+              "time": "10:30",
               "note": null
             }
           ]
@@ -15545,7 +15685,7 @@
           }
         ],
         "special": [],
-        "raw": "mon:07:00 tue:19:30 wed:10:00 thu:19:30 fri:10:00 saturday:15:00, 19:00 sunday:07:00, 10:30, 17:00"
+        "raw": "mon:07:00 tue:19:30 wed:10:00 thu:20:00 fri:10:30 saturday:15:00, 19:00 sunday:07:00, 10:30, 17:00"
       },
       "church_id": "201000635",
       "match_method": "phone"
